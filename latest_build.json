@@ -1,64 +1,62 @@
 {
-  "generated_at": "2026-11-28T12:00:00.094334-03:00",
-  "theme": "Leitura Curada",
+  "generated_at": "2026-11-29T12:00:00.067042-03:00",
+  "theme": "Radar Geral",
   "items_count": 5,
   "items": [
     {
-      "title": "1 dia Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "2 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "28/11/2026 12:00",
+      "published": "29/11/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "Malware escondido no GitHub rouba senhas de navegadores",
-      "source": "BoletimSec Notícias",
+      "title": "Malware no governo do Chile se replica a cada 10 minutos",
+      "source": "CISO Advisor",
       "priority": "Média",
-      "category": "threat",
-      "summary": "Hackers esconderam um ladrão de senhas em propostas de mudança de código enviadas a três projetos de código aberto no GitHub. Um dos projetos publicou 40 instaladores contaminados para Windows, Linux e macOS, que ficaram mais de um mês disponíveis para download. A StepSecurity decodificou amostras dos três projetos e identificou o código como PolinRider, campanha atribuída a atores ligados à Coreia do Norte. Vítimas que examinaram máquinas infectadas relataram que os estágios seguintes do malware miravam as senhas guardadas no navegador, os dados do Keychain do macOS e as credenciais do próprio GitHub.",
-      "link": "https://boletimsec.com/malware-escondido-no-github-rouba-senhas-de-navegadores/",
-      "published": "28/11/2026 12:00",
-      "cves": [],
-      "vendor": "Linux"
-    },
-    {
-      "title": "19.11.26 Segurança iFood sofre ataque hacker e expõe dados de clientes e entregadores; veja o que vazou",
-      "source": "Canaltech Segurança",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "O iFood confirmou nesta quinta-feira (19) que sofreu um ataque hacker que expôs dados pessoais de clientes, entregadores e representantes de restaurantes parceiros. A invasão ocorreu no sábado (14) e permitiu que criminosos acessassem informações como telefones, CPFs e, em determinados casos, dados de contas bancárias. A empresa ainda investiga o incidente e não informou quantas pessoas foram afetadas. Segundo o iFood, senhas, cartões de crédito, meios de pagamento e informações biométricas não foram comprometidos. Em comunicado oficial, a plataforma afirmou que não encontrou evidências de que os dados acessados tenham sido divulgados ou utilizados indevidamente até o momento.",
-      "link": "https://canaltech.com.br/seguranca/ifood-sofre-ataque-hacker-e-expoe-dados-de-clientes-e-entregadores-veja-o-que-vazou/",
-      "published": "28/11/2026 12:00",
+      "category": "identity",
+      "summary": "O ciberataque que afetou o Sistema de Atenção Consular (SAC) do Ministério das Relações Exteriores do Chile, plataforma responsável pelo registro e entrega de vistos, segue sem ser contido mais de três semanas após sua ocorrência, segundo reportagem do El Mostrador . O caso foi confirmado pela pasta e pela Agência Nacional de Cibersegurança (ANCI), que abriu investigação sobre a violação de segurança. De acordo com o texto, o ataque foi realizado por meio de uma manobra de phishing direcionada ao e-mail de um membro do corpo diplomático, que incluía uma armadilha com código malicioso embutido.",
+      "link": "https://www.cisoadvisor.com.br/chile-ataque-consular/",
+      "published": "29/11/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "Cibercriminosos invadem sites Drupal explorando falha do instalador",
-      "source": "BoletimSec Notícias",
+      "title": "Chatbots de IA direcionando para golpes",
+      "source": "CISO Advisor",
       "priority": "Baixa",
-      "category": "patches",
-      "summary": "Cibercriminosos exploram uma falha do instalador do Drupal que permite assumir o site sem fazer login. A equipe de segurança do projeto confirmou os ataques no aviso de 25 de novembro e liberou atualização para os três ramos do core que ainda recebem suporte. A falha dispensa autenticação: quem alcança o instalador assume o site sem senha. O Drupal classificou a CVE-2026-136716 em 21 de 25 na escala própria do projeto e informa que um ataque bem-sucedido expõe os dados privados do site e permite alterar ou apagar esses dados. A equipe não disse quantos sites foram comprometidos. O problema está no instalador que acompanha o core.",
-      "link": "https://boletimsec.com/cibercriminosos-invadem-sites-drupal-explorando-falha-do-instalador/",
-      "published": "28/11/2026 12:00",
-      "cves": [
-        "CVE-2026-136716"
-      ],
+      "category": "identity",
+      "summary": "Os links recomendados por chatbots de inteligência artificial não são sempre seguros. Uma investigação do Gen Threat Labs encontrou exemplos de ChatGPT indicando lojas falsas, sites de phishing e downloads maliciosos a usuários que buscavam produtos, softwares ou informações. Às vezes, até sites legítimos recomendados pela IA haviam sido comprometidos por criminosos, segundo publicação da Gen Digital . Em 90 dias, os produtos de segurança da Gen bloquearam mais de 260 mil eventos relacionados a ameaças associadas a serviços de chat com IA, incluindo links perigosos e ataques hospedados em plataformas de IA.",
+      "link": "https://www.cisoadvisor.com.br/chatbots-ia-golpes/",
+      "published": "29/11/2026 12:00",
+      "cves": [],
       "vendor": null
     },
     {
-      "title": "Cibercriminosos usam IA para invadir firewalls do Check Point",
-      "source": "BoletimSec Notícias",
+      "title": "Cibercrime com 84 mil contatos de WhatsApp no Brasil",
+      "source": "CISO Advisor",
       "priority": "Baixa",
-      "category": "threat",
-      "summary": "Cibercriminosos exfiltraram dados de 24 servidores de gerência do Check Point em uma campanha que atingiu 22 organizações. A GreyNoise acompanha o grupo como GT13 e avalia que ele opera com ferramental ofensivo movido por inteligência artificial. O alvo escolhido explica o dano. O Security Management é o painel que administra a política de todos os firewalls da empresa. A partir dele os invasores dispararam mais de cem tarefas de gerência, roubaram a base de dados dos firewalls e os arquivos da autoridade certificadora interna, emitiram um certificado novo e descarregaram as políticas de segurança, o que desliga a proteção dos equipamentos.",
-      "link": "https://boletimsec.com/cibercriminosos-usam-ia-para-invadir-firewalls-do-check-point/",
-      "published": "28/11/2026 12:00",
+      "category": "identity",
+      "summary": "Uma investigação da ZenoX, empresa brasileira de inteligência de ameaças, revelou uma operação criminosa com quase 84 mil contatos de WhatsApp destinados a fraudes bancárias e mais de 5,7 mil registros em um sistema de consulta de cartões vazados. A estrutura é operada pelo Plump Spider, grupo de cibercriminosos brasileiros que utiliza senhas roubadas e informações financeiras para preparar ataques, conforme relatório enviado pela empresa ao CISO Advisor. Segundo o estudo da ZenoX, o grupo mantém um servidor único e centralizado que reúne coleta de dados, consulta de credenciais, gestão de leads, campanhas coordenadas de phishing e monetização em uma plataforma unificada.",
+      "link": "https://www.cisoadvisor.com.br/plump-spider-whatsapp-credenciais/",
+      "published": "29/11/2026 12:00",
       "cves": [],
-      "vendor": "Check Point"
+      "vendor": null
+    },
+    {
+      "title": "Skimmer em checkout de 80 jornais nos EUA",
+      "source": "CISO Advisor",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Cerca de 80 sites de jornais dos Estados Unidos, incluindo o Boston Herald, o Denver Post e o New York Daily News, tiveram seus formulários de pagamento comprometidos por um skimmer de cartão. A partir de 13 de novembro, uma linha extra de código no formulário compartilhado passou a carregar malware que roubava números de cartão, datas de validade e códigos CVV nos leitores, segundo análise do Guard.io Labs . De acordo com o texto, os jornais compartilham um único checkout, construído sobre o software de assinatura da Naviga. O formulário de cartão é hospedado pelo processador de pagamentos Payway.",
+      "link": "https://www.cisoadvisor.com.br/skimmer-jornais-eua/",
+      "published": "29/11/2026 12:00",
+      "cves": [],
+      "vendor": null
     }
   ]
 }
