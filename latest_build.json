@@ -1,62 +1,64 @@
 {
-  "generated_at": "2026-11-29T12:00:00.067042-03:00",
-  "theme": "Radar Geral",
+  "generated_at": "2026-11-30T12:00:00.081399-03:00",
+  "theme": "Panorama Executivo",
   "items_count": 5,
   "items": [
     {
-      "title": "2 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "3 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "29/11/2026 12:00",
+      "published": "30/11/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "Malware no governo do Chile se replica a cada 10 minutos",
+      "title": "Falha no Tor Browser revela o IP real do usuário",
+      "source": "BoletimSec Notícias",
+      "priority": "Média",
+      "category": "patches",
+      "summary": "Uma falha no Tor Browser permitia que um site malicioso descobrisse o endereço IP público de quem abrisse a página, bastando um clique. A correção já estava distribuída antes de a pesquisa vir a público, na versão 15.0.23 do navegador. A Calif divulgou o trabalho em 26 de novembro, com demonstração contra o Tor Browser 15.0.22 no Linux, em configuração padrão. O Tor Project havia lançado a 15.0.23 em 15 de setembro, mais de dois meses antes, e a empresa confirmou que a versão nova barra o ataque demonstrado. O ponto de partida foi a CVE-2026-92027, falha de memória do Gecko, o motor do Firefox que o Tor Browser usa.",
+      "link": "https://boletimsec.com/falha-no-tor-browser-revela-o-ip-real-do-usuario/",
+      "published": "30/11/2026 12:00",
+      "cves": [
+        "CVE-2026-92027"
+      ],
+      "vendor": "Linux"
+    },
+    {
+      "title": "Pequenas empresas entram na mira dos golpes digitais",
       "source": "CISO Advisor",
       "priority": "Média",
-      "category": "identity",
-      "summary": "O ciberataque que afetou o Sistema de Atenção Consular (SAC) do Ministério das Relações Exteriores do Chile, plataforma responsável pelo registro e entrega de vistos, segue sem ser contido mais de três semanas após sua ocorrência, segundo reportagem do El Mostrador . O caso foi confirmado pela pasta e pela Agência Nacional de Cibersegurança (ANCI), que abriu investigação sobre a violação de segurança. De acordo com o texto, o ataque foi realizado por meio de uma manobra de phishing direcionada ao e-mail de um membro do corpo diplomático, que incluía uma armadilha com código malicioso embutido.",
-      "link": "https://www.cisoadvisor.com.br/chile-ataque-consular/",
-      "published": "29/11/2026 12:00",
+      "category": "patches",
+      "summary": "Pesquisa do Sebrae mostra que 44% dos pequenos negócios sofrem tentativas, mas só 17% estruturam proteção; mercado de cibersegurança se volta para esse segmento À medida que os negócios dependem mais de seus ambientes digitais, temas como disponibilidade, proteção de dados e resposta a incidentes ganham peso na continuidade das operações. É justamente entre as empresas menores que a defesa está menos estruturada. Pesquisa do Sebrae em parceria com a FGV IBRE, que ouviu 4.466 empreendedores, apontou que 44% dos pequenos negócios foram alvo de golpes digitais ou por telefone nos 12 meses anteriores, patamar próximo ao das médias e grandes empresas (47%).",
+      "link": "https://www.cisoadvisor.com.br/pequenas-empresas-entram-na-mira-dos-golpes-digitais/",
+      "published": "30/11/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "Chatbots de IA direcionando para golpes",
+      "title": "Fóruns criminosos se fragmentam, vazamentos crescem 15%",
       "source": "CISO Advisor",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Os links recomendados por chatbots de inteligência artificial não são sempre seguros. Uma investigação do Gen Threat Labs encontrou exemplos de ChatGPT indicando lojas falsas, sites de phishing e downloads maliciosos a usuários que buscavam produtos, softwares ou informações. Às vezes, até sites legítimos recomendados pela IA haviam sido comprometidos por criminosos, segundo publicação da Gen Digital . Em 90 dias, os produtos de segurança da Gen bloquearam mais de 260 mil eventos relacionados a ameaças associadas a serviços de chat com IA, incluindo links perigosos e ataques hospedados em plataformas de IA.",
-      "link": "https://www.cisoadvisor.com.br/chatbots-ia-golpes/",
-      "published": "29/11/2026 12:00",
+      "priority": "Média",
+      "category": "breach",
+      "summary": "Uma análise de dois anos da atividade em fóruns clandestinos, conduzida pelos pesquisadores de Exposure Management da Check Point Software, revelou que as sucessivas operações de autoridades contra os principais pontos de encontro do cibercrime provocaram fragmentação do ecossistema, mas não reduziram a atividade criminosa. Segundo o relatório Status of Darknet Forums , a média mensal de incidentes observados de violações e vazamentos de dados aumentou 15,3%, passando de 273 registros antes de abril de 2025 para 315 a partir daquele mês.",
+      "link": "https://www.cisoadvisor.com.br/fragmentacao-foruns-vazamentos/",
+      "published": "30/11/2026 12:00",
       "cves": [],
-      "vendor": null
+      "vendor": "Check Point"
     },
     {
-      "title": "Cibercrime com 84 mil contatos de WhatsApp no Brasil",
+      "title": "Força Aérea dos EUA sofre invasão em plataforma de nuvem",
       "source": "CISO Advisor",
       "priority": "Baixa",
-      "category": "identity",
-      "summary": "Uma investigação da ZenoX, empresa brasileira de inteligência de ameaças, revelou uma operação criminosa com quase 84 mil contatos de WhatsApp destinados a fraudes bancárias e mais de 5,7 mil registros em um sistema de consulta de cartões vazados. A estrutura é operada pelo Plump Spider, grupo de cibercriminosos brasileiros que utiliza senhas roubadas e informações financeiras para preparar ataques, conforme relatório enviado pela empresa ao CISO Advisor. Segundo o estudo da ZenoX, o grupo mantém um servidor único e centralizado que reúne coleta de dados, consulta de credenciais, gestão de leads, campanhas coordenadas de phishing e monetização em uma plataforma unificada.",
-      "link": "https://www.cisoadvisor.com.br/plump-spider-whatsapp-credenciais/",
-      "published": "29/11/2026 12:00",
+      "category": "patches",
+      "summary": "Hackers invadiram o Cloud One, a principal plataforma de computação em nuvem da Força Aérea dos Estados Unidos, potencialmente comprometendo uma vasta coleção de dados táticos, de pessoal e de logística, segundo reportagem da Reuters citada pelo Decrypt . A intrusão foi descoberta no último mês, durante trabalhos de atualização do sistema, e os investigadores acionaram o Comando Cibernético dos EUA para avaliar os danos. De acordo com a publicação, o Cloud One foi lançado em 2017 como uma solução centralizada para as necessidades de TI da Força Aérea, reunindo recursos da Microsoft, Amazon, Oracle e Alphabet para executar dezenas de aplicações.",
+      "link": "https://www.cisoadvisor.com.br/forca-aerea-eua-cloud-one/",
+      "published": "30/11/2026 12:00",
       "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "Skimmer em checkout de 80 jornais nos EUA",
-      "source": "CISO Advisor",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Cerca de 80 sites de jornais dos Estados Unidos, incluindo o Boston Herald, o Denver Post e o New York Daily News, tiveram seus formulários de pagamento comprometidos por um skimmer de cartão. A partir de 13 de novembro, uma linha extra de código no formulário compartilhado passou a carregar malware que roubava números de cartão, datas de validade e códigos CVV nos leitores, segundo análise do Guard.io Labs . De acordo com o texto, os jornais compartilham um único checkout, construído sobre o software de assinatura da Naviga. O formulário de cartão é hospedado pelo processador de pagamentos Payway.",
-      "link": "https://www.cisoadvisor.com.br/skimmer-jornais-eua/",
-      "published": "29/11/2026 12:00",
-      "cves": [],
-      "vendor": null
+      "vendor": "Microsoft"
     }
   ]
 }
