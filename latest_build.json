@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-11-30T12:00:00.081399-03:00",
-  "theme": "Panorama Executivo",
+  "generated_at": "2026-12-01T12:00:00.314870-03:00",
+  "theme": "Patching e CVEs",
   "items_count": 5,
   "items": [
     {
-      "title": "3 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "Falha crítica no WP Rocket é explorada em sites WordPress",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Atacantes exploram ativamente uma falha crítica, rastreada como CVE-2026-125812, no plugin de cache WP Rocket, que permite executar código PHP arbitrário em sites WordPress. O WP Rocket é um plugin pago que melhora o desempenho de sites por meio de cache de páginas, otimização de CSS e carregamento tardio de imagens. Segundo a desenvolvedora WP Media, o plugin é usado em mais de 5,6 milhões de sites por 394 mil clientes. A falha decorre de validação insuficiente de dados enviados a um endpoint público, o que permite a atacantes não autenticados gravar e executar código PHP baixado de uma fonte externa.",
+      "link": "https://www.cisoadvisor.com.br/falha-critica-no-wp-rocket-e-explorada-em-sites-wordpress/",
+      "published": "01/12/2026 12:00",
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "4 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "30/11/2026 12:00",
+      "published": "01/12/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "Falha no Tor Browser revela o IP real do usuário",
-      "source": "BoletimSec Notícias",
+      "title": "Cohesity amplia proteção do AWS Backup para ambientes locais",
+      "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
-      "summary": "Uma falha no Tor Browser permitia que um site malicioso descobrisse o endereço IP público de quem abrisse a página, bastando um clique. A correção já estava distribuída antes de a pesquisa vir a público, na versão 15.0.23 do navegador. A Calif divulgou o trabalho em 26 de novembro, com demonstração contra o Tor Browser 15.0.22 no Linux, em configuração padrão. O Tor Project havia lançado a 15.0.23 em 15 de setembro, mais de dois meses antes, e a empresa confirmou que a versão nova barra o ataque demonstrado. O ponto de partida foi a CVE-2026-92027, falha de memória do Gecko, o motor do Firefox que o Tor Browser usa.",
-      "link": "https://boletimsec.com/falha-no-tor-browser-revela-o-ip-real-do-usuario/",
-      "published": "30/11/2026 12:00",
-      "cves": [
-        "CVE-2026-92027"
-      ],
-      "vendor": "Linux"
+      "summary": "A Cohesity, parceira da Amazon Web Services (AWS), anunciou que o AWS Backup passou a proteger cargas de trabalho locais e autogerenciadas usando a tecnologia de proteção de dados da empresa. O anúncio foi feito em novembro de 2026. O AWS Backup é um serviço totalmente gerenciado que centraliza e automatiza a proteção de dados em serviços da AWS e cargas de trabalho híbridas. Com a integração, clientes podem proteger cargas executadas em seus próprios data centers e cargas autogerenciadas no Amazon Elastic Compute Cloud (Amazon EC2), gerenciando esses backups junto com os recursos totalmente gerenciados protegidos na AWS dentro do próprio AWS Backup.",
+      "link": "https://www.cisoadvisor.com.br/cohesity-amplia-protecao-do-aws-backup-para-ambientes-locais/",
+      "published": "01/12/2026 12:00",
+      "cves": [],
+      "vendor": "AWS"
     },
     {
-      "title": "Pequenas empresas entram na mira dos golpes digitais",
+      "title": "Anatel atualiza regras de cibersegurança e cobra reporte de ataque DDoS",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "threat",
+      "summary": "A regulação de cibersegurança no Brasil está fechando o cerco sobre as empresas que tratam o tema como assunto de segundo plano. A Anatel tem regulamento próprio para as redes de telecomunicações e mantém obrigações que valem para toda prestadora, independentemente do porte . Para a agência, a conectividade virou infraestrutura crítica, até para a soberania nacional. O funcionamento da norma foi detalhado por Andrey Pérez, gerente de Controle e Qualidade da Anatel, no webinar Mitigando os Ataques DDoS nas Redes de Telecomunicações, promovido pelo Portal IPNews e divulgado em 30 de novembro.",
+      "link": "https://boletimsec.com/anatel-atualiza-regras-de-ciberseguranca-e-cobra-reporte-de-ataque-ddos/",
+      "published": "01/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "Pequenas empresas na mira dos golpes digitais",
       "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
       "summary": "Pesquisa do Sebrae mostra que 44% dos pequenos negócios sofrem tentativas, mas só 17% estruturam proteção; mercado de cibersegurança se volta para esse segmento À medida que os negócios dependem mais de seus ambientes digitais, temas como disponibilidade, proteção de dados e resposta a incidentes ganham peso na continuidade das operações. É justamente entre as empresas menores que a defesa está menos estruturada. Pesquisa do Sebrae em parceria com a FGV IBRE, que ouviu 4.466 empreendedores, apontou que 44% dos pequenos negócios foram alvo de golpes digitais ou por telefone nos 12 meses anteriores, patamar próximo ao das médias e grandes empresas (47%).",
       "link": "https://www.cisoadvisor.com.br/pequenas-empresas-entram-na-mira-dos-golpes-digitais/",
-      "published": "30/11/2026 12:00",
+      "published": "01/12/2026 12:00",
       "cves": [],
       "vendor": null
-    },
-    {
-      "title": "Fóruns criminosos se fragmentam, vazamentos crescem 15%",
-      "source": "CISO Advisor",
-      "priority": "Média",
-      "category": "breach",
-      "summary": "Uma análise de dois anos da atividade em fóruns clandestinos, conduzida pelos pesquisadores de Exposure Management da Check Point Software, revelou que as sucessivas operações de autoridades contra os principais pontos de encontro do cibercrime provocaram fragmentação do ecossistema, mas não reduziram a atividade criminosa. Segundo o relatório Status of Darknet Forums , a média mensal de incidentes observados de violações e vazamentos de dados aumentou 15,3%, passando de 273 registros antes de abril de 2025 para 315 a partir daquele mês.",
-      "link": "https://www.cisoadvisor.com.br/fragmentacao-foruns-vazamentos/",
-      "published": "30/11/2026 12:00",
-      "cves": [],
-      "vendor": "Check Point"
-    },
-    {
-      "title": "Força Aérea dos EUA sofre invasão em plataforma de nuvem",
-      "source": "CISO Advisor",
-      "priority": "Baixa",
-      "category": "patches",
-      "summary": "Hackers invadiram o Cloud One, a principal plataforma de computação em nuvem da Força Aérea dos Estados Unidos, potencialmente comprometendo uma vasta coleção de dados táticos, de pessoal e de logística, segundo reportagem da Reuters citada pelo Decrypt . A intrusão foi descoberta no último mês, durante trabalhos de atualização do sistema, e os investigadores acionaram o Comando Cibernético dos EUA para avaliar os danos. De acordo com a publicação, o Cloud One foi lançado em 2017 como uma solução centralizada para as necessidades de TI da Força Aérea, reunindo recursos da Microsoft, Amazon, Oracle e Alphabet para executar dezenas de aplicações.",
-      "link": "https://www.cisoadvisor.com.br/forca-aerea-eua-cloud-one/",
-      "published": "30/11/2026 12:00",
-      "cves": [],
-      "vendor": "Microsoft"
     }
   ]
 }
