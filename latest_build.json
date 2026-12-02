@@ -1,62 +1,60 @@
 {
-  "generated_at": "2026-12-01T12:00:00.314870-03:00",
-  "theme": "Patching e CVEs",
+  "generated_at": "2026-12-02T12:00:00.025939-03:00",
+  "theme": "Phishing e Identidade",
   "items_count": 5,
   "items": [
     {
-      "title": "Falha crítica no WP Rocket é explorada em sites WordPress",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Atacantes exploram ativamente uma falha crítica, rastreada como CVE-2026-125812, no plugin de cache WP Rocket, que permite executar código PHP arbitrário em sites WordPress. O WP Rocket é um plugin pago que melhora o desempenho de sites por meio de cache de páginas, otimização de CSS e carregamento tardio de imagens. Segundo a desenvolvedora WP Media, o plugin é usado em mais de 5,6 milhões de sites por 394 mil clientes. A falha decorre de validação insuficiente de dados enviados a um endpoint público, o que permite a atacantes não autenticados gravar e executar código PHP baixado de uma fonte externa.",
-      "link": "https://www.cisoadvisor.com.br/falha-critica-no-wp-rocket-e-explorada-em-sites-wordpress/",
-      "published": "01/12/2026 12:00",
-      "cves": [
-        "CVE-2026-125812"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "4 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "5 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "01/12/2026 12:00",
+      "published": "02/12/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "Cohesity amplia proteção do AWS Backup para ambientes locais",
+      "title": "CISA alerta para ataques automatizados com agentes de IA",
       "source": "CISO Advisor",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "A Cohesity, parceira da Amazon Web Services (AWS), anunciou que o AWS Backup passou a proteger cargas de trabalho locais e autogerenciadas usando a tecnologia de proteção de dados da empresa. O anúncio foi feito em novembro de 2026. O AWS Backup é um serviço totalmente gerenciado que centraliza e automatiza a proteção de dados em serviços da AWS e cargas de trabalho híbridas. Com a integração, clientes podem proteger cargas executadas em seus próprios data centers e cargas autogerenciadas no Amazon Elastic Compute Cloud (Amazon EC2), gerenciando esses backups junto com os recursos totalmente gerenciados protegidos na AWS dentro do próprio AWS Backup.",
-      "link": "https://www.cisoadvisor.com.br/cohesity-amplia-protecao-do-aws-backup-para-ambientes-locais/",
-      "published": "01/12/2026 12:00",
-      "cves": [],
-      "vendor": "AWS"
-    },
-    {
-      "title": "Anatel atualiza regras de cibersegurança e cobra reporte de ataque DDoS",
-      "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "threat",
-      "summary": "A regulação de cibersegurança no Brasil está fechando o cerco sobre as empresas que tratam o tema como assunto de segundo plano. A Anatel tem regulamento próprio para as redes de telecomunicações e mantém obrigações que valem para toda prestadora, independentemente do porte . Para a agência, a conectividade virou infraestrutura crítica, até para a soberania nacional. O funcionamento da norma foi detalhado por Andrey Pérez, gerente de Controle e Qualidade da Anatel, no webinar Mitigando os Ataques DDoS nas Redes de Telecomunicações, promovido pelo Portal IPNews e divulgado em 30 de novembro.",
-      "link": "https://boletimsec.com/anatel-atualiza-regras-de-ciberseguranca-e-cobra-reporte-de-ataque-ddos/",
-      "published": "01/12/2026 12:00",
+      "summary": "A CISA identificou agentes de ameaça que usam frameworks ofensivos agênticos (AOFs, na sigla em inglês), como ARTEX, Cairn, PentAGI, HexStrike e Cyber Strike AI, para ampliar a velocidade e a escala de suas invasões. Essas ferramentas, movidas por modelos de linguagem (LLMs), empregam agentes de superinteligência (SI) para automatizar etapas das operações ofensivas. Até novembro de 2026, a agência respondeu a diversos incidentes com AOFs nos Estados Unidos, que atingiram agências civis do Poder Executivo federal (FCEB), governos estaduais, locais, tribais e territoriais (SLTT) e organizações de infraestrutura crítica.",
+      "link": "https://www.cisoadvisor.com.br/cisa-alerta-para-ataques-automatizados-com-agentes-de-ia/",
+      "published": "02/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "Pequenas empresas na mira dos golpes digitais",
-      "source": "CISO Advisor",
+      "title": "1 dia Segurança Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança.",
+      "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
+      "published": "02/12/2026 12:00",
+      "cves": [],
+      "vendor": "Windows"
+    },
+    {
+      "title": "6 dias Segurança Black Friday: Amazon e Apple estão entre as marcas mais usadas em golpes",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Amazon, Apple e Netflix estão entre as marcas mais utilizadas por criminosos em golpes que miram consumidores online. Às vésperas da Black Friday, que acontece nesta sexta-feira (27), um levantamento da Kaspersky aponta que as tentativas de phishing que utilizam o nome da Amazon cresceram 411,6% em 2026. Entre janeiro e outubro deste ano, a empresa de cibersegurança bloqueou mais de 19 milhões de tentativas de acesso a páginas fraudulentas que imitavam lojas virtuais, bancos e serviços de pagamento, um aumento de 198,1% em relação ao mesmo período de 2025.",
+      "link": "https://canaltech.com.br/seguranca/black-friday-amazon-e-apple-estao-entre-as-marcas-mais-usadas-em-golpes/",
+      "published": "02/12/2026 12:00",
+      "cves": [],
+      "vendor": "Apple"
+    },
+    {
+      "title": "Ransomware Rhysida utiliza IA para atacar hospitais e escolas",
+      "source": "BoletimSec Notícias",
       "priority": "Média",
-      "category": "patches",
-      "summary": "Pesquisa do Sebrae mostra que 44% dos pequenos negócios sofrem tentativas, mas só 17% estruturam proteção; mercado de cibersegurança se volta para esse segmento À medida que os negócios dependem mais de seus ambientes digitais, temas como disponibilidade, proteção de dados e resposta a incidentes ganham peso na continuidade das operações. É justamente entre as empresas menores que a defesa está menos estruturada. Pesquisa do Sebrae em parceria com a FGV IBRE, que ouviu 4.466 empreendedores, apontou que 44% dos pequenos negócios foram alvo de golpes digitais ou por telefone nos 12 meses anteriores, patamar próximo ao das médias e grandes empresas (47%).",
-      "link": "https://www.cisoadvisor.com.br/pequenas-empresas-entram-na-mira-dos-golpes-digitais/",
-      "published": "01/12/2026 12:00",
+      "category": "threat",
+      "summary": "Um afiliado do ransomware Rhysida usou um assistente de programação com inteligência artificial para apoiar ataques contra organizações de saúde e de educação. Numa rede escolar o operador criptografou servidores de arquivo e de backup, e numa organização de saúde preparou a implantação do ransomware com o backup como primeiro alvo. A inteligência artificial não escolheu as vítimas nem decidiu quando travar os arquivos. O operador usou o OpenCode, assistente de código aberto, para reconhecimento, montagem de ferramenta e controle do próprio trabalho em várias invasões ao mesmo tempo. Ele definiu o alcance de cada ação e aprovou o que era sensível.",
+      "link": "https://boletimsec.com/ransomware-rhysida-utiliza-ia-para-atacar-hospitais-e-escolas/",
+      "published": "02/12/2026 12:00",
       "cves": [],
       "vendor": null
     }
