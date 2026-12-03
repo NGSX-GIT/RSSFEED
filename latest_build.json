@@ -1,62 +1,66 @@
 {
-  "generated_at": "2026-12-02T12:00:00.025939-03:00",
-  "theme": "Phishing e Identidade",
+  "generated_at": "2026-12-03T12:00:00.078313-03:00",
+  "theme": "Cloud, DevSecOps e Supply Chain",
   "items_count": 5,
   "items": [
     {
-      "title": "5 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "50 mil credenciais roubadas, 19 mil vítimas",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Uma campanha automatizada de roubo de credenciais, batizada de React2Keys, comprometeu a infraestrutura de CI/CD, nuvem e IA associada a mais de 400 organizações e resultou no roubo de mais de 50 mil credenciais de mais de 19 mil vítimas em todo o mundo. A descoberta foi feita pela equipe de inteligência de ameaças da CloudSEK e detalhada em publicação no blog da empresa . Segundo o relatório, a operação é totalmente automatizada e construída sobre a vulnerabilidade React2Shell (CVE-2025-55182, com CVSS 10.0), uma falha crítica de execução remota de código sem autenticação de Server Actions do Next.js.",
+      "link": "https://www.cisoadvisor.com.br/react2keys-roubo-credenciais/",
+      "published": "03/12/2026 12:00",
+      "cves": [
+        "CVE-2025-55182"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "Falha no Docker Sandboxes pode vazar chaves de API",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Uma vulnerabilidade no Docker Sandboxes, ferramenta que executa agentes de programação com IA em ambientes isolados, pode expor chaves de API de desenvolvedores a invasores que distribuam atualizações maliciosas de kits de agentes de terceiros. A falha, identificada como CVE-2026-136998 , foi corrigida na versão 0.55.0, publicada em 30 de novembro. O problema está na forma como o Docker Sandboxes reaproveita aprovações de credenciais e na ausência de verificações essenciais. Quando o desenvolvedor aprova um kit, a ferramenta registra quais domínios podem receber a chave. Nas execuções seguintes, porém, confere apenas se o serviço de IA foi aprovado.",
+      "link": "https://www.cisoadvisor.com.br/falha-no-docker-sandboxes-pode-vazar-chaves-de-api/",
+      "published": "03/12/2026 12:00",
+      "cves": [
+        "CVE-2026-136998"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "6 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "02/12/2026 12:00",
+      "published": "03/12/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "CISA alerta para ataques automatizados com agentes de IA",
+      "title": "Alerta para provedores de acesso: 0-days e ataques com IA",
       "source": "CISO Advisor",
       "priority": "Alta",
-      "category": "threat",
-      "summary": "A CISA identificou agentes de ameaça que usam frameworks ofensivos agênticos (AOFs, na sigla em inglês), como ARTEX, Cairn, PentAGI, HexStrike e Cyber Strike AI, para ampliar a velocidade e a escala de suas invasões. Essas ferramentas, movidas por modelos de linguagem (LLMs), empregam agentes de superinteligência (SI) para automatizar etapas das operações ofensivas. Até novembro de 2026, a agência respondeu a diversos incidentes com AOFs nos Estados Unidos, que atingiram agências civis do Poder Executivo federal (FCEB), governos estaduais, locais, tribais e territoriais (SLTT) e organizações de infraestrutura crítica.",
-      "link": "https://www.cisoadvisor.com.br/cisa-alerta-para-ataques-automatizados-com-agentes-de-ia/",
-      "published": "02/12/2026 12:00",
+      "category": "patches",
+      "summary": "A Solustic publicou nesta quarta-feira, 2 de dezembro, um boletim de inteligência de ameaças voltado a provedores regionais de internet. Segundo o documento, o principal vetor de ataque está nos equipamentos que fazem a conexão entre a rede do provedor e a internet, como roteadores de borda, concentradores VPN, firewalls e os aparelhos instalados na casa do assinante. A empresa afirma que esses dispositivos concentram os 0-days e as novas entradas no catálogo de vulnerabilidades KEV, com exploração confirmada. De acordo com o boletim , o catálogo KEV da CISA, agência de segurança cibernética dos EUA, registrou em 2026, até 27 de novembro, 322 entradas, contra 224 no mesmo período de 2025.",
+      "link": "https://www.cisoadvisor.com.br/boletim-provedores-roteadores-ia/",
+      "published": "03/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "1 dia Segurança Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança.",
-      "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
-      "published": "02/12/2026 12:00",
-      "cves": [],
-      "vendor": "Windows"
-    },
-    {
-      "title": "6 dias Segurança Black Friday: Amazon e Apple estão entre as marcas mais usadas em golpes",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Amazon, Apple e Netflix estão entre as marcas mais utilizadas por criminosos em golpes que miram consumidores online. Às vésperas da Black Friday, que acontece nesta sexta-feira (27), um levantamento da Kaspersky aponta que as tentativas de phishing que utilizam o nome da Amazon cresceram 411,6% em 2026. Entre janeiro e outubro deste ano, a empresa de cibersegurança bloqueou mais de 19 milhões de tentativas de acesso a páginas fraudulentas que imitavam lojas virtuais, bancos e serviços de pagamento, um aumento de 198,1% em relação ao mesmo período de 2025.",
-      "link": "https://canaltech.com.br/seguranca/black-friday-amazon-e-apple-estao-entre-as-marcas-mais-usadas-em-golpes/",
-      "published": "02/12/2026 12:00",
-      "cves": [],
-      "vendor": "Apple"
-    },
-    {
-      "title": "Ransomware Rhysida utiliza IA para atacar hospitais e escolas",
+      "title": "Falhas no Android permitem execução remota sem ação do usuário",
       "source": "BoletimSec Notícias",
       "priority": "Média",
-      "category": "threat",
-      "summary": "Um afiliado do ransomware Rhysida usou um assistente de programação com inteligência artificial para apoiar ataques contra organizações de saúde e de educação. Numa rede escolar o operador criptografou servidores de arquivo e de backup, e numa organização de saúde preparou a implantação do ransomware com o backup como primeiro alvo. A inteligência artificial não escolheu as vítimas nem decidiu quando travar os arquivos. O operador usou o OpenCode, assistente de código aberto, para reconhecimento, montagem de ferramenta e controle do próprio trabalho em várias invasões ao mesmo tempo. Ele definiu o alcance de cada ação e aprovou o que era sensível.",
-      "link": "https://boletimsec.com/ransomware-rhysida-utiliza-ia-para-atacar-hospitais-e-escolas/",
-      "published": "02/12/2026 12:00",
+      "category": "patches",
+      "summary": "Três falhas corrigidas no Android 17 QPR2 permitem rodar código no aparelho sem nenhuma ação do dono, segundo as descrições de CVE escritas pelo Google. Duas podem ser exploradas de forma remota, uma no componente que decodifica vídeo MPEG-2 e outra no IMS, o subsistema que a operadora usa para entregar voz. A terceira exige atacante em posição próxima. As três estão entre 85 falhas divulgadas nas notas de segurança da versão trimestral, todas listadas no componente System e classificadas pela empresa como de severidade alta. O aparelho fica protegido ao rodar o QPR2 com nível de patch de 1º de dezembro ou posterior.",
+      "link": "https://boletimsec.com/falhas-no-android-permitem-execucao-remota-sem-acao-do-usuario/",
+      "published": "03/12/2026 12:00",
       "cves": [],
-      "vendor": null
+      "vendor": "Google"
     }
   ]
 }
