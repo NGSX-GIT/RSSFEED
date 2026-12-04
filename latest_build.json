@@ -1,66 +1,64 @@
 {
-  "generated_at": "2026-12-03T12:00:00.078313-03:00",
-  "theme": "Cloud, DevSecOps e Supply Chain",
+  "generated_at": "2026-12-04T12:00:00.043036-03:00",
+  "theme": "Top da Semana",
   "items_count": 5,
   "items": [
     {
-      "title": "50 mil credenciais roubadas, 19 mil vítimas",
-      "source": "CISO Advisor",
+      "title": "Falha crítica no JetBrains permite sequestro de agente de build",
+      "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Uma campanha automatizada de roubo de credenciais, batizada de React2Keys, comprometeu a infraestrutura de CI/CD, nuvem e IA associada a mais de 400 organizações e resultou no roubo de mais de 50 mil credenciais de mais de 19 mil vítimas em todo o mundo. A descoberta foi feita pela equipe de inteligência de ameaças da CloudSEK e detalhada em publicação no blog da empresa . Segundo o relatório, a operação é totalmente automatizada e construída sobre a vulnerabilidade React2Shell (CVE-2025-55182, com CVSS 10.0), uma falha crítica de execução remota de código sem autenticação de Server Actions do Next.js.",
-      "link": "https://www.cisoadvisor.com.br/react2keys-roubo-credenciais/",
-      "published": "03/12/2026 12:00",
+      "summary": "A JetBrains publicou atualizações para uma falha crítica no TeamCity que deixa um atacante sem conta assumir o lugar de um agente de build autorizado. A brecha recebeu o identificador CVE-2026-136858 e nota 9.1, e atinge todas as versões do TeamCity On-Premises, a edição que o cliente instala na própria infraestrutura. O problema está na autenticação do canal por onde o servidor conversa com os agentes. Segundo o alerta da fabricante, quem alcançar esse servidor por HTTP ou HTTPS consegue se passar por um agente já autorizado, sem precisar de login nem de conta de usuário na ferramenta.",
+      "link": "https://boletimsec.com/falha-critica-no-jetbrains-permite-sequestro-de-agente-de-build/",
+      "published": "04/12/2026 12:00",
       "cves": [
-        "CVE-2025-55182"
+        "CVE-2026-136858"
       ],
       "vendor": null
     },
     {
-      "title": "Falha no Docker Sandboxes pode vazar chaves de API",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Uma vulnerabilidade no Docker Sandboxes, ferramenta que executa agentes de programação com IA em ambientes isolados, pode expor chaves de API de desenvolvedores a invasores que distribuam atualizações maliciosas de kits de agentes de terceiros. A falha, identificada como CVE-2026-136998 , foi corrigida na versão 0.55.0, publicada em 30 de novembro. O problema está na forma como o Docker Sandboxes reaproveita aprovações de credenciais e na ausência de verificações essenciais. Quando o desenvolvedor aprova um kit, a ferramenta registra quais domínios podem receber a chave. Nas execuções seguintes, porém, confere apenas se o serviço de IA foi aprovado.",
-      "link": "https://www.cisoadvisor.com.br/falha-no-docker-sandboxes-pode-vazar-chaves-de-api/",
-      "published": "03/12/2026 12:00",
-      "cves": [
-        "CVE-2026-136998"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "6 dias Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "27.11.26 Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
       "source": "Canaltech Segurança",
       "priority": "Alta",
       "category": "patches",
       "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
       "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "03/12/2026 12:00",
+      "published": "04/12/2026 12:00",
       "cves": [],
       "vendor": "Google"
     },
     {
-      "title": "Alerta para provedores de acesso: 0-days e ataques com IA",
+      "title": "Falhas de zero clique no Microsoft 365 Copilot expõem dados internos",
+      "source": "BoletimSec Notícias",
+      "priority": "Média",
+      "category": "patches",
+      "summary": "Três falhas no Microsoft 365 Copilot deixavam um remetente de fora roubar informação confidencial da empresa sem que o destinatário abrisse o e-mail, e a fabricante já publicou a correção das três. Os pesquisadores que as acharam batizaram o conjunto de ReLeak. O ataque explora o que a Microsoft chama de indirect prompt injection. Em vez de digitar a ordem na conversa, o golpista a esconde no conteúdo que o assistente vai ler sozinho. As três cadeias passaram pelas proteções que a empresa mantém contra instrução disfarçada em material recuperado. Zero clique não significa que o dado sai assim que a mensagem chega.",
+      "link": "https://boletimsec.com/falhas-de-zero-clique-no-microsoft-365-copilot-expoem-dados-internos/",
+      "published": "04/12/2026 12:00",
+      "cves": [],
+      "vendor": "Microsoft"
+    },
+    {
+      "title": "Nutanix lança Element para virtualização em empresas menores",
       "source": "CISO Advisor",
       "priority": "Alta",
-      "category": "patches",
-      "summary": "A Solustic publicou nesta quarta-feira, 2 de dezembro, um boletim de inteligência de ameaças voltado a provedores regionais de internet. Segundo o documento, o principal vetor de ataque está nos equipamentos que fazem a conexão entre a rede do provedor e a internet, como roteadores de borda, concentradores VPN, firewalls e os aparelhos instalados na casa do assinante. A empresa afirma que esses dispositivos concentram os 0-days e as novas entradas no catálogo de vulnerabilidades KEV, com exploração confirmada. De acordo com o boletim , o catálogo KEV da CISA, agência de segurança cibernética dos EUA, registrou em 2026, até 27 de novembro, 322 entradas, contra 224 no mesmo período de 2025.",
-      "link": "https://www.cisoadvisor.com.br/boletim-provedores-roteadores-ia/",
-      "published": "03/12/2026 12:00",
+      "category": "cloud",
+      "summary": "A Nutanix anunciou o Nutanix Element, solução que leva o hipervisor AHV e a infraestrutura Nutanix Cloud Infrastructure (NCI) a empresas com ambientes de TI menores, com a qualidade e a confiabilidade de uma infraestrutura corporativa. O anúncio foi feito hoje pela empresa, segundo comunicado. Segundo a Nutanix, empresas que executam aplicações críticas precisam de infraestrutura confiável e de alto desempenho, sem a complexidade ou os custos de plataformas projetadas para ambientes muito maiores.",
+      "link": "https://www.cisoadvisor.com.br/nutanix-lanca-element-para-virtualizacao-em-empresas-menores/",
+      "published": "04/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "Falhas no Android permitem execução remota sem ação do usuário",
-      "source": "BoletimSec Notícias",
+      "title": "Microsoft alerta para malware em instaladores do SoftwareOK",
+      "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
-      "summary": "Três falhas corrigidas no Android 17 QPR2 permitem rodar código no aparelho sem nenhuma ação do dono, segundo as descrições de CVE escritas pelo Google. Duas podem ser exploradas de forma remota, uma no componente que decodifica vídeo MPEG-2 e outra no IMS, o subsistema que a operadora usa para entregar voz. A terceira exige atacante em posição próxima. As três estão entre 85 falhas divulgadas nas notas de segurança da versão trimestral, todas listadas no componente System e classificadas pela empresa como de severidade alta. O aparelho fica protegido ao rodar o QPR2 com nível de patch de 1º de dezembro ou posterior.",
-      "link": "https://boletimsec.com/falhas-no-android-permitem-execucao-remota-sem-acao-do-usuario/",
-      "published": "03/12/2026 12:00",
+      "summary": "A Microsoft alertou que instaladores e atualizações adulterados do Q-Dir e do DesktopOK, dois utilitários para Windows da SoftwareOK, deram a atacantes uma forma de controlar PCs infectados mesmo após o usuário sair da conta ou reiniciar a máquina. Os pacotes alterados vinham dos canais oficiais de download e atualização do fornecedor e abriam o utilitário legítimo como esperado, enquanto instalavam silenciosamente o DeviceSync, um trojan de acesso remoto (RAT) em Python, segundo a pesquisa . O Q-Dir é um gerenciador de arquivos, e o DesktopOK salva e restaura layouts de ícones da área de trabalho.",
+      "link": "https://www.cisoadvisor.com.br/microsoft-alerta-para-malware-em-instaladores-do-softwareok/",
+      "published": "04/12/2026 12:00",
       "cves": [],
-      "vendor": "Google"
+      "vendor": "Microsoft"
     }
   ]
 }
