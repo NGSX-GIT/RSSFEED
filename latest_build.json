@@ -1,64 +1,62 @@
 {
-  "generated_at": "2026-12-04T12:00:00.043036-03:00",
-  "theme": "Top da Semana",
+  "generated_at": "2026-12-05T12:00:00.024377-03:00",
+  "theme": "Leitura Curada",
   "items_count": 5,
   "items": [
     {
-      "title": "Falha crítica no JetBrains permite sequestro de agente de build",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A JetBrains publicou atualizações para uma falha crítica no TeamCity que deixa um atacante sem conta assumir o lugar de um agente de build autorizado. A brecha recebeu o identificador CVE-2026-136858 e nota 9.1, e atinge todas as versões do TeamCity On-Premises, a edição que o cliente instala na própria infraestrutura. O problema está na autenticação do canal por onde o servidor conversa com os agentes. Segundo o alerta da fabricante, quem alcançar esse servidor por HTTP ou HTTPS consegue se passar por um agente já autorizado, sem precisar de login nem de conta de usuário na ferramenta.",
-      "link": "https://boletimsec.com/falha-critica-no-jetbrains-permite-sequestro-de-agente-de-build/",
-      "published": "04/12/2026 12:00",
-      "cves": [
-        "CVE-2026-136858"
-      ],
+      "title": "Prevent Senior sofre ataque hacker, dados vazam",
+      "source": "CISO Advisor",
+      "priority": "Média",
+      "category": "breach",
+      "summary": "A Prevent Senior identificou o vazamento de dados de beneficiários após a ocorrência de um ataque hacker. Em nota ao CISO Advisor, a operadora de saúde informou que já comunicou às autoridades policiais e à Agência Nacional de Proteção de Dados (ANPD) para que o caso seja investigado, e que os beneficiários receberam um comunicado com orientações. Segundo o comunicado enviado aos clientes, a empresa foi vítima de um ataque cibernético que resultou em acesso não autorizado a dados de beneficiários, e que assim que identificou o ataque, a Prevent Senior bloqueou o acesso, adotou medidas de contenção e reforçou a segurança dos sistemas.",
+      "link": "https://www.cisoadvisor.com.br/prevent-senior-ataque-hacker/",
+      "published": "05/12/2026 12:00",
+      "cves": [],
       "vendor": null
     },
     {
-      "title": "27.11.26 Segurança Extensão falsa do Planilhas Google é usada para espionar e roubar e-mails do Gmail",
+      "title": "3 dias Segurança Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber",
       "source": "Canaltech Segurança",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Uma extensão falsa do Planilhas Google (Google Sheets) está sendo utilizada por cibercriminosos para espionar e roubar e-mails do Gmail . A ferramenta maliciosa consegue monitorar até dez contas simultaneamente e pode voltar a interceptar mensagens mesmo após o usuário alterar sua senha. O ataque foi detalhado nesta terça-feira (24) por pesquisadores da empresa de cibersegurança Gen Threat Labs. A extensão é instalada no Google Chrome sem o conhecimento da vítima pelo Remus Stealer, um malware desenvolvido para roubar informações de usuários do Windows. Os responsáveis pelo malware afirmavam ter descoberto uma vulnerabilidade no Gmail.",
-      "link": "https://canaltech.com.br/seguranca/extensao-falsa-do-planilhas-google-e-usada-para-espionar-e-roubar-e-mails-do-gmail/",
-      "published": "04/12/2026 12:00",
-      "cves": [],
-      "vendor": "Google"
-    },
-    {
-      "title": "Falhas de zero clique no Microsoft 365 Copilot expõem dados internos",
-      "source": "BoletimSec Notícias",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "Três falhas no Microsoft 365 Copilot deixavam um remetente de fora roubar informação confidencial da empresa sem que o destinatário abrisse o e-mail, e a fabricante já publicou a correção das três. Os pesquisadores que as acharam batizaram o conjunto de ReLeak. O ataque explora o que a Microsoft chama de indirect prompt injection. Em vez de digitar a ordem na conversa, o golpista a esconde no conteúdo que o assistente vai ler sozinho. As três cadeias passaram pelas proteções que a empresa mantém contra instrução disfarçada em material recuperado. Zero clique não significa que o dado sai assim que a mensagem chega.",
-      "link": "https://boletimsec.com/falhas-de-zero-clique-no-microsoft-365-copilot-expoem-dados-internos/",
-      "published": "04/12/2026 12:00",
-      "cves": [],
-      "vendor": "Microsoft"
-    },
-    {
-      "title": "Nutanix lança Element para virtualização em empresas menores",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "cloud",
-      "summary": "A Nutanix anunciou o Nutanix Element, solução que leva o hipervisor AHV e a infraestrutura Nutanix Cloud Infrastructure (NCI) a empresas com ambientes de TI menores, com a qualidade e a confiabilidade de uma infraestrutura corporativa. O anúncio foi feito hoje pela empresa, segundo comunicado. Segundo a Nutanix, empresas que executam aplicações críticas precisam de infraestrutura confiável e de alto desempenho, sem a complexidade ou os custos de plataformas projetadas para ambientes muito maiores.",
-      "link": "https://www.cisoadvisor.com.br/nutanix-lanca-element-para-virtualizacao-em-empresas-menores/",
-      "published": "04/12/2026 12:00",
+      "priority": "Baixa",
+      "category": "threat",
+      "summary": "Pesquisadores da empresa de cibersegurança ESET divulgaram, nesta terça-feira (1º), a descoberta de um novo malware para Android capaz de transmitir a tela do celular em tempo real sem o consentimento do usuário . Batizada de TZRat, a ameaça também permite que criminosos controlem o aparelho remotamente e roubem senhas e informações financeiras. O malware foi descoberto em 22 de setembro de 2026 e, posteriormente, identificado em celulares na Romênia e nos Emirados Árabes Unidos. Até o momento, não há registros de infecções no Brasil no levantamento da empresa.",
+      "link": "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/",
+      "published": "05/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "Microsoft alerta para malware em instaladores do SoftwareOK",
+      "title": "RAT Neural Override usa IA para planejar ataques e mirar SCADA",
+      "source": "CISO Advisor",
+      "priority": "Média",
+      "category": "identity",
+      "summary": "Pesquisadores da Unit 42, da Palo Alto Networks, identificaram e analisaram o Neural Override, um trojan de acesso remoto (RAT) em Python para Windows controlado via Telegram. O código revela um piloto automático movido a IA capaz de executar ataques sem intervenção do atacante e uma capacidade ainda não determinada de atingir sistemas SCADA por meio de um módulo separado que a equipe ainda não localizou, segundo a análise . O malware usa a API do OpenRouter para acessar modelos de linguagem (LLMs) e analisar sistemas comprometidos.",
+      "link": "https://www.cisoadvisor.com.br/rat-neural-override-usa-ia-para-planejar-ataques-e-mirar-scada/",
+      "published": "05/12/2026 12:00",
+      "cves": [],
+      "vendor": "Palo Alto"
+    },
+    {
+      "title": "HPE amplia controle de nuvem soberana e resiliência cibernética",
       "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
-      "summary": "A Microsoft alertou que instaladores e atualizações adulterados do Q-Dir e do DesktopOK, dois utilitários para Windows da SoftwareOK, deram a atacantes uma forma de controlar PCs infectados mesmo após o usuário sair da conta ou reiniciar a máquina. Os pacotes alterados vinham dos canais oficiais de download e atualização do fornecedor e abriam o utilitário legítimo como esperado, enquanto instalavam silenciosamente o DeviceSync, um trojan de acesso remoto (RAT) em Python, segundo a pesquisa . O Q-Dir é um gerenciador de arquivos, e o DesktopOK salva e restaura layouts de ícones da área de trabalho.",
-      "link": "https://www.cisoadvisor.com.br/microsoft-alerta-para-malware-em-instaladores-do-softwareok/",
-      "published": "04/12/2026 12:00",
+      "summary": "A HPE anunciou novos recursos de nuvem soberana para empresas reguladas, órgãos governamentais e provedores de serviços, com foco em controle sobre posicionamento de cargas de trabalho, gerenciamento de infraestrutura e resiliência de dados. O anúncio foi feito nesta quarta-feira (2/12), durante o HPE Discover Barcelona 2026, segundo comunicado da empresa. Segundo a HPE, os requisitos de soberania se estendem por todo o ciclo de vida de uma carga de trabalho e determinam quem pode acessar os sistemas, onde fica a telemetria operacional e como os serviços críticos são restaurados após uma interrupção.",
+      "link": "https://www.cisoadvisor.com.br/hpe-amplia-controle-de-nuvem-soberana-e-resiliencia-cibernetica/",
+      "published": "05/12/2026 12:00",
       "cves": [],
-      "vendor": "Microsoft"
+      "vendor": null
+    },
+    {
+      "title": "4 dias Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
+      "source": "Canaltech Segurança",
+      "priority": "Média",
+      "category": "patches",
+      "summary": "Um spyware desenvolvido por uma empresa italiana especializada em tecnologias de vigilância governamental ficou disponível na App Store por cerca de seis meses sem ser detectado pela Apple. O software espião \"UltraMob\" era capaz de acessar conversas do WhatsApp , monitorar a localização dos usuários e gravar áudios pelo microfone do iPhone. A descoberta foi divulgada nesta segunda-feira (30) pela organização italiana de direitos digitais Osservatorio Nessuno em parceria com o portal 404 Media. O aplicativo malicioso esteve disponível na loja oficial da Apple entre abril e setembro de 2026, quando foi removido após uma denúncia dos pesquisadores.",
+      "link": "https://canaltech.com.br/seguranca/spyware-governamental-ficou-seis-meses-na-app-store-e-espionava-ate-o-whatsapp/",
+      "published": "05/12/2026 12:00",
+      "cves": [],
+      "vendor": "Apple"
     }
   ]
 }
