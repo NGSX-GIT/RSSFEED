@@ -1,64 +1,69 @@
 {
-  "generated_at": "2026-12-06T12:00:00.026690-03:00",
-  "theme": "Radar Geral",
+  "generated_at": "2026-12-07T12:00:00.173813-03:00",
+  "theme": "Panorama Executivo",
   "items_count": 5,
   "items": [
     {
-      "title": "Firewall as a service é lançado pela CheckPoint Software",
+      "title": "Veeam: falhas críticas de agosto entram em exploração ativa",
       "source": "CISO Advisor",
-      "priority": "Baixa",
-      "category": "cloud",
-      "summary": "A Check Point Software anunciou a disponibilidade geral do Cloud Firewall as a Service nos marketplaces da Amazon Web Services (AWS) Marketplace , Microsoft Marketplace e Google Cloud Marketplace . Quando combinado às soluções de segurança de IA da Check Point, o Cloud Firewall as a Service dá origem ao Check Point AI Network Firewall, que oferece visibilidade e controle na camada da rede sobre o tráfego gerado por aplicações e cargas de trabalho de inteligência artificial. Conforme as empresas disponibilizam novas cargas de trabalho em múltiplos ambientes de nuvem, a proteção de rede precisa acompanhar o crescimento dos negócios.",
-      "link": "https://www.cisoadvisor.com.br/firewall-as-a-service-e-lancado-pela-checkpoint-software/",
-      "published": "06/12/2026 12:00",
-      "cves": [],
-      "vendor": "Microsoft"
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Duas vulnerabilidades críticas corrigidas em agosto no Veeam Service Provider Console já são usadas em ataques reais, de acordo com o Centro Canadense de Cibersegurança. As brechas recebem os identificadores CVE-2026-58072 e CVE-2026-58073 e foram reportadas por meio do HackerOne. O console afetado é uma plataforma Windows de administração e monitoramento usada por provedores de serviços gerenciados (MSPs) para controlar rotinas de backup e recuperação de desastres do Veeam. A primeira brecha permite que um invasor com privilégios baixos grave arquivos arbitrários no servidor de gerenciamento e alcance execução remota de código.",
+      "link": "https://www.cisoadvisor.com.br/veeam-falhas-criticas-de-agosto-entram-em-exploracao-ativa/",
+      "published": "07/12/2026 12:00",
+      "cves": [
+        "CVE-2026-58072",
+        "CVE-2026-58073"
+      ],
+      "vendor": "Windows"
     },
     {
-      "title": "5 dias Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
+      "title": "Falhas críticas no Veeam dão controle de servidores de backup",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Falhas críticas no Veeam Backup & Replication podem entregar acesso de administrador, permitir a execução de código no servidor que guarda as cópias e expor as credenciais salvas na ferramenta. Sete das vulnerabilidades levam classificação crítica. A empresa ampliou o aviso de segurança KB4948 em 1 de dezembro para detalhar outras 20 falhas já corrigidas na versão 13.1.2, publicada em 27 de outubro. O documento passou a cobrir 24 vulnerabilidades, e a Veeam não relatou exploração ativa de nenhuma delas. A mais grave, identificada como CVE-2026-108144, recebeu nota 9,5 na escala CVSS 4.0.",
+      "link": "https://boletimsec.com/falhas-criticas-no-veeam-dao-controle-de-servidores-de-backup/",
+      "published": "07/12/2026 12:00",
+      "cves": [
+        "CVE-2026-108144"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "Acronis corrige zero-day explorado no plugin de backup",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Acronis publicou na quinta-feira (3/12) correções emergenciais para uma vulnerabilidade de alta severidade no plugin de Backup para cPanel & WHM, explorada em ambiente real como zero-day. A falha, rastreada como CVE-2026-87887 (CVSS de 7.5), é descrita como um problema de autorização imprópria que pode levar à divulgação de informações sensíveis. A Acronis não divulgou detalhes técnicos da falha, mas alertou que a exploração foi detectada em ataques limitados e direcionados contra implantações do plugin de Backup para cPanel & WHM.",
+      "link": "https://www.cisoadvisor.com.br/acronis-corrige-zero-day-explorado-no-plugin-de-backup/",
+      "published": "07/12/2026 12:00",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "IA vira alvo e arma de ciberataques, aponta AWS",
+      "source": "CISO Advisor",
+      "priority": "Média",
+      "category": "patches",
+      "summary": "As tentativas de explorar vulnerabilidades conhecidas em ferramentas de desenvolvimento, servidores e plataformas de gestão de modelos de inteligência artificial cresceram aproximadamente 800% entre o primeiro e o terceiro trimestre de 2026, passando de 680 mil para 6,2 milhões de ocorrências. O dado consta de relatório da Amazon Web Services (AWS) baseado em 12 meses de monitoramento da MadPot, rede global de sensores-isca que registra quase dois bilhões de interações maliciosas por dia. No mesmo período, ataques contra tecnologias tradicionais, como aplicações web, redes e dispositivos conectados, avançaram apenas 80%.",
+      "link": "https://www.cisoadvisor.com.br/ia-vira-alvo-e-arma-de-ciberataques-aws/",
+      "published": "07/12/2026 12:00",
+      "cves": [],
+      "vendor": "AWS"
+    },
+    {
+      "title": "6 dias Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
       "source": "Canaltech Segurança",
       "priority": "Média",
       "category": "patches",
       "summary": "Um spyware desenvolvido por uma empresa italiana especializada em tecnologias de vigilância governamental ficou disponível na App Store por cerca de seis meses sem ser detectado pela Apple. O software espião \"UltraMob\" era capaz de acessar conversas do WhatsApp , monitorar a localização dos usuários e gravar áudios pelo microfone do iPhone. A descoberta foi divulgada nesta segunda-feira (30) pela organização italiana de direitos digitais Osservatorio Nessuno em parceria com o portal 404 Media. O aplicativo malicioso esteve disponível na loja oficial da Apple entre abril e setembro de 2026, quando foi removido após uma denúncia dos pesquisadores.",
       "link": "https://canaltech.com.br/seguranca/spyware-governamental-ficou-seis-meses-na-app-store-e-espionava-ate-o-whatsapp/",
-      "published": "06/12/2026 12:00",
+      "published": "07/12/2026 12:00",
       "cves": [],
       "vendor": "Apple"
-    },
-    {
-      "title": "5 dias Segurança Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança.",
-      "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
-      "published": "06/12/2026 12:00",
-      "cves": [],
-      "vendor": "Windows"
-    },
-    {
-      "title": "Django4Shell pode levar a execução de código em servidores",
-      "source": "BoletimSec Notícias",
-      "priority": "Baixa",
-      "category": "patches",
-      "summary": "O Django publicou atualizações que corrigem sete falhas, entre elas a CVE-2026-124827, de nota 9.0, batizada de Django4shell pelo pesquisador que a encontrou. A brecha está no GeoDjango, o módulo de dados geográficos, e dá ao invasor controle sobre o caminho, o nome e o conteúdo de um arquivo gravado no servidor. Atribuir dado raster ao RasterField com o parâmetro name sob controle do usuário e driver fora do padrão faz a biblioteca GDAL gravar arquivo em local escolhido pelo atacante. Como o RasterField recai sobre o campo de formulário CharField, a falha era alcançável por padrão em modelo registrado no admin ou que use ModelForms e serializers graváveis.",
-      "link": "https://boletimsec.com/django4shell-pode-levar-a-execucao-de-codigo-em-servidores/",
-      "published": "06/12/2026 12:00",
-      "cves": [
-        "CVE-2026-124827"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "4 dias Segurança Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "threat",
-      "summary": "Pesquisadores da empresa de cibersegurança ESET divulgaram, nesta terça-feira (1º), a descoberta de um novo malware para Android capaz de transmitir a tela do celular em tempo real sem o consentimento do usuário . Batizada de TZRat, a ameaça também permite que criminosos controlem o aparelho remotamente e roubem senhas e informações financeiras. O malware foi descoberto em 22 de setembro de 2026 e, posteriormente, identificado em celulares na Romênia e nos Emirados Árabes Unidos. Até o momento, não há registros de infecções no Brasil no levantamento da empresa.",
-      "link": "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/",
-      "published": "06/12/2026 12:00",
-      "cves": [],
-      "vendor": null
     }
   ]
 }
