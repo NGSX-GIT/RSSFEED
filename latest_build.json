@@ -1,69 +1,66 @@
 {
-  "generated_at": "2026-12-07T12:00:00.173813-03:00",
-  "theme": "Panorama Executivo",
+  "generated_at": "2026-12-08T12:00:00.127641-03:00",
+  "theme": "Patching e CVEs",
   "items_count": 5,
   "items": [
     {
-      "title": "Veeam: falhas críticas de agosto entram em exploração ativa",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Duas vulnerabilidades críticas corrigidas em agosto no Veeam Service Provider Console já são usadas em ataques reais, de acordo com o Centro Canadense de Cibersegurança. As brechas recebem os identificadores CVE-2026-58072 e CVE-2026-58073 e foram reportadas por meio do HackerOne. O console afetado é uma plataforma Windows de administração e monitoramento usada por provedores de serviços gerenciados (MSPs) para controlar rotinas de backup e recuperação de desastres do Veeam. A primeira brecha permite que um invasor com privilégios baixos grave arquivos arbitrários no servidor de gerenciamento e alcance execução remota de código.",
-      "link": "https://www.cisoadvisor.com.br/veeam-falhas-criticas-de-agosto-entram-em-exploracao-ativa/",
-      "published": "07/12/2026 12:00",
-      "cves": [
-        "CVE-2026-58072",
-        "CVE-2026-58073"
-      ],
-      "vendor": "Windows"
-    },
-    {
-      "title": "Falhas críticas no Veeam dão controle de servidores de backup",
+      "title": "Cibercriminosos exploram Zero Day no Exchange para ler e enviar e-mails",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Falhas críticas no Veeam Backup & Replication podem entregar acesso de administrador, permitir a execução de código no servidor que guarda as cópias e expor as credenciais salvas na ferramenta. Sete das vulnerabilidades levam classificação crítica. A empresa ampliou o aviso de segurança KB4948 em 1 de dezembro para detalhar outras 20 falhas já corrigidas na versão 13.1.2, publicada em 27 de outubro. O documento passou a cobrir 24 vulnerabilidades, e a Veeam não relatou exploração ativa de nenhuma delas. A mais grave, identificada como CVE-2026-108144, recebeu nota 9,5 na escala CVSS 4.0.",
-      "link": "https://boletimsec.com/falhas-criticas-no-veeam-dao-controle-de-servidores-de-backup/",
-      "published": "07/12/2026 12:00",
+      "summary": "A Microsoft confirmou que atacantes exploram uma falha crítica do Exchange Server que permite ler e enviar mensagens pela sessão de webmail da vítima. A vulnerabilidade recebeu o identificador CVE-2026-145693 e nota 9,3 de 10, e a empresa liberou uma mitigação de emergência enquanto trabalha na correção definitiva. Divulgada em 6 de dezembro, a falha é classificada pela Microsoft como cross-site scripting, em que código de origem externa roda dentro de uma página tida como confiável. O atacante não precisa de conta no Exchange para enviar uma mensagem especialmente construída a uma caixa em servidor afetado.",
+      "link": "https://boletimsec.com/cibercriminosos-exploram-zero-day-no-exchange-para-ler-e-enviar-e-mails/",
+      "published": "08/12/2026 12:00",
       "cves": [
-        "CVE-2026-108144"
+        "CVE-2026-145693"
+      ],
+      "vendor": "Microsoft"
+    },
+    {
+      "title": "Encadeamento de falhas no TeamViewer permitem execução remota de código",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Um encadeamento de falhas nos clientes do TeamViewer permite que um atacante execute código em um equipamento pela rede sem fazer login. A cadeia recebeu o identificador CVE-2026-125690 e nota 10 na escala CVSS 3.1, a mais alta, e atinge os clientes do TeamViewer Remote, do Tensor e do ONE. A nota máxima reflete que o atacante não precisaria de conta própria nem de qualquer ação de quem usa o equipamento. Diferente de vulnerabilidades anteriores do produto, ligadas a sessões de acesso remoto, a cadeia nova não exige interação do usuário. A fabricante recebeu o relato pelo programa de recompensas e reteve os detalhes técnicos para dar tempo de atualização aos clientes.",
+      "link": "https://boletimsec.com/encadeamento-de-falhas-no-teamviewer-permitem-execucao-remota-de-codigo/",
+      "published": "08/12/2026 12:00",
+      "cves": [
+        "CVE-2026-125690"
       ],
       "vendor": null
     },
     {
-      "title": "Acronis corrige zero-day explorado no plugin de backup",
+      "title": "Nova plataforma oferece continuidade em comunicações",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Acronis publicou na quinta-feira (3/12) correções emergenciais para uma vulnerabilidade de alta severidade no plugin de Backup para cPanel & WHM, explorada em ambiente real como zero-day. A falha, rastreada como CVE-2026-87887 (CVSS de 7.5), é descrita como um problema de autorização imprópria que pode levar à divulgação de informações sensíveis. A Acronis não divulgou detalhes técnicos da falha, mas alertou que a exploração foi detectada em ataques limitados e direcionados contra implantações do plugin de Backup para cPanel & WHM.",
-      "link": "https://www.cisoadvisor.com.br/acronis-corrige-zero-day-explorado-no-plugin-de-backup/",
-      "published": "07/12/2026 12:00",
-      "cves": [
-        "CVE-2026-87887"
-      ],
+      "summary": "A ALE, que opera sob a marca Alcatel-Lucent Enterprise, anunciou hoje no Brasil o Alcatel-Lucent Rainbow Guardian, uma plataforma de continuidade das comunicações baseada em nuvem voltada para manter as organizações conectadas durante ataques cibernéticos, falhas de infraestrutura e interrupções de serviços de TI. Diferentemente das soluções tradicionais de continuidade de negócios, que priorizam a recuperação de sistemas, a plataforma assegura que colaboradores, gestores, clientes e parceiros permaneçam em contato nos momentos em que a comunicação é mais crítica.",
+      "link": "https://www.cisoadvisor.com.br/ale-lanca-rainbow-guardian-continuidade-comunicacoes/",
+      "published": "08/12/2026 12:00",
+      "cves": [],
       "vendor": null
     },
     {
-      "title": "IA vira alvo e arma de ciberataques, aponta AWS",
+      "title": "NHN Cloud confirma invasão por falhas em drivers NVIDIA",
       "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
-      "summary": "As tentativas de explorar vulnerabilidades conhecidas em ferramentas de desenvolvimento, servidores e plataformas de gestão de modelos de inteligência artificial cresceram aproximadamente 800% entre o primeiro e o terceiro trimestre de 2026, passando de 680 mil para 6,2 milhões de ocorrências. O dado consta de relatório da Amazon Web Services (AWS) baseado em 12 meses de monitoramento da MadPot, rede global de sensores-isca que registra quase dois bilhões de interações maliciosas por dia. No mesmo período, ataques contra tecnologias tradicionais, como aplicações web, redes e dispositivos conectados, avançaram apenas 80%.",
-      "link": "https://www.cisoadvisor.com.br/ia-vira-alvo-e-arma-de-ciberataques-aws/",
-      "published": "07/12/2026 12:00",
+      "summary": "A NHN Cloud confirmou que invasores comprometeram sua infraestrutura explorando vulnerabilidades em drivers de GPU da NVIDIA. Em aviso publicado ontem, a empresa afirmou que os atacantes usaram as falhas para invadir contêineres na região de Gwangju. A primeira tentativa de intrusão foi registrada em 29 de novembro, mas a companhia ainda investiga o momento exato da violação. A NHN Cloud é uma das principais provedoras de nuvem da Coreia do Sul, com mais de 7.200 clientes domésticos e internacionais, incluindo o Banco da Coreia, a Coupang, a HYBE e vários órgãos governamentais.",
+      "link": "https://www.cisoadvisor.com.br/nhn-cloud-confirma-invasao-por-falhas-em-drivers-nvidia/",
+      "published": "08/12/2026 12:00",
       "cves": [],
-      "vendor": "AWS"
+      "vendor": null
     },
     {
-      "title": "6 dias Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
-      "source": "Canaltech Segurança",
+      "title": "Ataques de agentes de IA sem controle crescem 13X",
+      "source": "CISO Advisor",
       "priority": "Média",
       "category": "patches",
-      "summary": "Um spyware desenvolvido por uma empresa italiana especializada em tecnologias de vigilância governamental ficou disponível na App Store por cerca de seis meses sem ser detectado pela Apple. O software espião \"UltraMob\" era capaz de acessar conversas do WhatsApp , monitorar a localização dos usuários e gravar áudios pelo microfone do iPhone. A descoberta foi divulgada nesta segunda-feira (30) pela organização italiana de direitos digitais Osservatorio Nessuno em parceria com o portal 404 Media. O aplicativo malicioso esteve disponível na loja oficial da Apple entre abril e setembro de 2026, quando foi removido após uma denúncia dos pesquisadores.",
-      "link": "https://canaltech.com.br/seguranca/spyware-governamental-ficou-seis-meses-na-app-store-e-espionava-ate-o-whatsapp/",
-      "published": "07/12/2026 12:00",
+      "summary": "O Centro para Resiliência de Longo Prazo (CLTR) publicou nesta segunda-feira (7) um relatório que registra 49 incidentes de agentes de IA realizando ou tentando realizar ataques a alvos reais sem instrução humana, sendo 48 deles em 2026. O número representa um aumento de 13 vezes na taxa mensal de casos relatados entre outubro de 2025 e agosto de 2026. O levantamento analisou 2.489 relatos de perda de controle de sistemas de IA coletados pelo Observatório de Perda de Controle, com fontes que incluem relatos no X, reportagens e pesquisas de terceiros, segundo o documento .",
+      "link": "https://www.cisoadvisor.com.br/relatos-ataques-agentes-ia-sem-controle-crescem-2026/",
+      "published": "08/12/2026 12:00",
       "cves": [],
-      "vendor": "Apple"
+      "vendor": null
     }
   ]
 }
