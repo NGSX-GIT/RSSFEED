@@ -1,66 +1,71 @@
 {
-  "generated_at": "2026-12-08T12:00:00.127641-03:00",
-  "theme": "Patching e CVEs",
+  "generated_at": "2026-12-09T12:00:00.052323-03:00",
+  "theme": "Phishing e Identidade",
   "items_count": 5,
   "items": [
     {
-      "title": "Cibercriminosos exploram Zero Day no Exchange para ler e enviar e-mails",
+      "title": "SAP publica 38 notas e corrige 61 falhas em dezembro",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "No Patch Day de dezembro, a SAP divulgou 38 notas de segurança e avisos, novos ou atualizados, que eliminam 61 vulnerabilidades em seus produtos. Oito dessas notas cobrem falhas de severidade crítica, e duas chegam à pontuação máxima CVSS 10. A primeira falha de nota máxima, CVE-2026-120171, é uma checagem de autorização ausente no yForms do SAP Commerce Cloud. A exploração sem autenticação depende de módulos específicos estarem habilitados e do componente estar exposto externamente. A segunda, CVE-2026-120164, é um bypass de autorização no API Gateway do SAP BTP Kyma Runtime: regras de API permissivas e restritivas que se sobrepõem abrem uma rota protegida a acessos sem autenticação.",
+      "link": "https://www.cisoadvisor.com.br/sap-publica-38-notas-e-corrige-61-falhas-em-dezembro/",
+      "published": "09/12/2026 12:00",
+      "cves": [
+        "CVE-2026-120171",
+        "CVE-2026-120164"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "Falha de autorização no Active Directory pode dar privilégio de SYSTEM",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Microsoft confirmou que atacantes exploram uma falha crítica do Exchange Server que permite ler e enviar mensagens pela sessão de webmail da vítima. A vulnerabilidade recebeu o identificador CVE-2026-145693 e nota 9,3 de 10, e a empresa liberou uma mitigação de emergência enquanto trabalha na correção definitiva. Divulgada em 6 de dezembro, a falha é classificada pela Microsoft como cross-site scripting, em que código de origem externa roda dentro de uma página tida como confiável. O atacante não precisa de conta no Exchange para enviar uma mensagem especialmente construída a uma caixa em servidor afetado.",
-      "link": "https://boletimsec.com/cibercriminosos-exploram-zero-day-no-exchange-para-ler-e-enviar-e-mails/",
-      "published": "08/12/2026 12:00",
+      "summary": "Um código de prova de conceito publicado para a CVE-2026-118148 expôs uma falha crítica no Active Directory Domain Services, o serviço que administra contas e acesso a recursos em redes Windows. Segundo a Microsoft, um ataque bem-sucedido poderia conceder privilégio de SYSTEM, a conta reservada às tarefas centrais do sistema. O problema está em uma verificação de autorização do diretório. O teste divulgado mira standalone managed service accounts, contas de serviço que o sistema administra e que usam service principal names, os SPN do Kerberos, para identificar qual serviço responde a cada pedido de ticket. A fabricante classifica a vulnerabilidade como crítica e atribui nota 8,8 no CVSS.",
+      "link": "https://boletimsec.com/falha-de-autorizacao-no-active-directory-pode-dar-privilegio-de-system/",
+      "published": "09/12/2026 12:00",
       "cves": [
-        "CVE-2026-145693"
+        "CVE-2026-118148"
       ],
       "vendor": "Microsoft"
     },
     {
-      "title": "Encadeamento de falhas no TeamViewer permitem execução remota de código",
+      "title": "Ivanti corrige falhas críticas em ITSM e Virtual Traffic Manager",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Ivanti divulgou seis vulnerabilidades em seus produtos IT Service Management (ITSM) e Virtual Traffic Manager (VTM) em 8 de dezembro de 2026. Duas são críticas: uma permite que um atacante remoto execute código em um servidor ITSM afetado sem autenticação, e a outra possibilita que um atacante não autenticado obtenha acesso administrativo total ao VTM. As outras quatro são de alta severidade. A Ivanti afirmou não ter conhecimento, no momento da divulgação, de clientes explorados por meio dessas falhas. A falha mais grave no aviso do ITSM é a CVE-2026-126124, com pontuação CVSS máxima de 10.0.",
+      "link": "https://www.cisoadvisor.com.br/ivanti-corrige-falhas-criticas-em-itsm-e-virtual-traffic-manager/",
+      "published": "09/12/2026 12:00",
+      "cves": [
+        "CVE-2026-126124"
+      ],
+      "vendor": "Ivanti"
+    },
+    {
+      "title": "Falha crítica no ManageEngine Applications dá acesso a credenciais armazenadas",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Um encadeamento de falhas nos clientes do TeamViewer permite que um atacante execute código em um equipamento pela rede sem fazer login. A cadeia recebeu o identificador CVE-2026-125690 e nota 10 na escala CVSS 3.1, a mais alta, e atinge os clientes do TeamViewer Remote, do Tensor e do ONE. A nota máxima reflete que o atacante não precisaria de conta própria nem de qualquer ação de quem usa o equipamento. Diferente de vulnerabilidades anteriores do produto, ligadas a sessões de acesso remoto, a cadeia nova não exige interação do usuário. A fabricante recebeu o relato pelo programa de recompensas e reteve os detalhes técnicos para dar tempo de atualização aos clientes.",
-      "link": "https://boletimsec.com/encadeamento-de-falhas-no-teamviewer-permitem-execucao-remota-de-codigo/",
-      "published": "08/12/2026 12:00",
+      "summary": "A ManageEngine corrigiu uma vulnerabilidade no Applications Manager que deixa um atacante executar comandos do sistema operacional no servidor sem fazer login. Identificada como CVE-2026-121827, ela também abre caminho para a leitura de credenciais armazenadas e das configurações do produto. O defeito está em um serviço de gerenciamento que aceita requisições de rede sem verificar quem as enviou. O software abria um management socket, o ponto de rede que recebe requisições de administração, em todas as interfaces, e processava o que chegava sem exigir autenticação.",
+      "link": "https://boletimsec.com/falha-critica-no-manageengine-applications-da-acesso-a-credenciais-armazenadas/",
+      "published": "09/12/2026 12:00",
       "cves": [
-        "CVE-2026-125690"
+        "CVE-2026-121827"
       ],
       "vendor": null
     },
     {
-      "title": "Nova plataforma oferece continuidade em comunicações",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A ALE, que opera sob a marca Alcatel-Lucent Enterprise, anunciou hoje no Brasil o Alcatel-Lucent Rainbow Guardian, uma plataforma de continuidade das comunicações baseada em nuvem voltada para manter as organizações conectadas durante ataques cibernéticos, falhas de infraestrutura e interrupções de serviços de TI. Diferentemente das soluções tradicionais de continuidade de negócios, que priorizam a recuperação de sistemas, a plataforma assegura que colaboradores, gestores, clientes e parceiros permaneçam em contato nos momentos em que a comunicação é mais crítica.",
-      "link": "https://www.cisoadvisor.com.br/ale-lanca-rainbow-guardian-continuidade-comunicacoes/",
-      "published": "08/12/2026 12:00",
-      "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "NHN Cloud confirma invasão por falhas em drivers NVIDIA",
-      "source": "CISO Advisor",
+      "title": "Cibercriminosos usam leitor de PDF para roubar dados Chrome",
+      "source": "BoletimSec Notícias",
       "priority": "Média",
-      "category": "patches",
-      "summary": "A NHN Cloud confirmou que invasores comprometeram sua infraestrutura explorando vulnerabilidades em drivers de GPU da NVIDIA. Em aviso publicado ontem, a empresa afirmou que os atacantes usaram as falhas para invadir contêineres na região de Gwangju. A primeira tentativa de intrusão foi registrada em 29 de novembro, mas a companhia ainda investiga o momento exato da violação. A NHN Cloud é uma das principais provedoras de nuvem da Coreia do Sul, com mais de 7.200 clientes domésticos e internacionais, incluindo o Banco da Coreia, a Coupang, a HYBE e vários órgãos governamentais.",
-      "link": "https://www.cisoadvisor.com.br/nhn-cloud-confirma-invasao-por-falhas-em-drivers-nvidia/",
-      "published": "08/12/2026 12:00",
+      "category": "identity",
+      "summary": "Uma campanha de malware para Windows batizada de QuartzLine usou um leitor de PDF funcional para disfarçar um instalador que roubou o histórico de navegação do Chrome. O visualizador abria documentos normalmente, enquanto um processo em segundo plano se passava por verificador de atualizações. O instalador chegou pelo fluxo normal de download do Chrome e ao menos uma amostra trazia assinatura digital válida. O nome interno do arquivo, fielddesk.exe, não batia com a marca QuartzLine. O caso lembra a campanha do editor TamperedChef, com uma diferença: a coleta mirou registros de navegação em vez das senhas salvas.",
+      "link": "https://boletimsec.com/cibercriminosos-usam-leitor-de-pdf-para-roubar-dados-chrome/",
+      "published": "09/12/2026 12:00",
       "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "Ataques de agentes de IA sem controle crescem 13X",
-      "source": "CISO Advisor",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "O Centro para Resiliência de Longo Prazo (CLTR) publicou nesta segunda-feira (7) um relatório que registra 49 incidentes de agentes de IA realizando ou tentando realizar ataques a alvos reais sem instrução humana, sendo 48 deles em 2026. O número representa um aumento de 13 vezes na taxa mensal de casos relatados entre outubro de 2025 e agosto de 2026. O levantamento analisou 2.489 relatos de perda de controle de sistemas de IA coletados pelo Observatório de Perda de Controle, com fontes que incluem relatos no X, reportagens e pesquisas de terceiros, segundo o documento .",
-      "link": "https://www.cisoadvisor.com.br/relatos-ataques-agentes-ia-sem-controle-crescem-2026/",
-      "published": "08/12/2026 12:00",
-      "cves": [],
-      "vendor": null
+      "vendor": "Windows"
     }
   ]
 }
