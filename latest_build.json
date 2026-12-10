@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-09T12:00:00.052323-03:00",
-  "theme": "Phishing e Identidade",
+  "generated_at": "2026-12-10T12:00:00.135430-03:00",
+  "theme": "Cloud, DevSecOps e Supply Chain",
   "items_count": 5,
   "items": [
     {
-      "title": "SAP publica 38 notas e corrige 61 falhas em dezembro",
+      "title": "1.329 patches, recorde anual da Microsoft",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "No Patch Day de dezembro, a SAP divulgou 38 notas de segurança e avisos, novos ou atualizados, que eliminam 61 vulnerabilidades em seus produtos. Oito dessas notas cobrem falhas de severidade crítica, e duas chegam à pontuação máxima CVSS 10. A primeira falha de nota máxima, CVE-2026-120171, é uma checagem de autorização ausente no yForms do SAP Commerce Cloud. A exploração sem autenticação depende de módulos específicos estarem habilitados e do componente estar exposto externamente. A segunda, CVE-2026-120164, é um bypass de autorização no API Gateway do SAP BTP Kyma Runtime: regras de API permissivas e restritivas que se sobrepõem abrem uma rota protegida a acessos sem autenticação.",
-      "link": "https://www.cisoadvisor.com.br/sap-publica-38-notas-e-corrige-61-falhas-em-dezembro/",
-      "published": "09/12/2026 12:00",
+      "summary": "A Microsoft encerrou 2026 com o maior Patch Tuesday de sua história, corrigindo 1.329 vulnerabilidades em dezembro, segundo o levantamento da Qualys. O total do ano supera 6.600 correções, mais de cinco vezes o recorde anterior, de 2020. A edição de dezembro inclui 108 falhas críticas e 1.220 de severidade importante, além de quatro zero-days, dois deles sob exploração ativa: uma elevação de privilégio no Azure API Management que expõe segredos do Key Vault (CVE-2026-139934) e uma falha de spoofing no Outlook Web Access do Exchange Server que permite sequestro de sessão (CVE-2026-145693), a mesma divulgada pela Microsoft na segunda-feira.",
+      "link": "https://www.cisoadvisor.com.br/patch-tuesday-dezembro-1329-falhas-recorde-microsoft/",
+      "published": "10/12/2026 12:00",
       "cves": [
-        "CVE-2026-120171",
-        "CVE-2026-120164"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "Falha de autorização no Active Directory pode dar privilégio de SYSTEM",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Um código de prova de conceito publicado para a CVE-2026-118148 expôs uma falha crítica no Active Directory Domain Services, o serviço que administra contas e acesso a recursos em redes Windows. Segundo a Microsoft, um ataque bem-sucedido poderia conceder privilégio de SYSTEM, a conta reservada às tarefas centrais do sistema. O problema está em uma verificação de autorização do diretório. O teste divulgado mira standalone managed service accounts, contas de serviço que o sistema administra e que usam service principal names, os SPN do Kerberos, para identificar qual serviço responde a cada pedido de ticket. A fabricante classifica a vulnerabilidade como crítica e atribui nota 8,8 no CVSS.",
-      "link": "https://boletimsec.com/falha-de-autorizacao-no-active-directory-pode-dar-privilegio-de-system/",
-      "published": "09/12/2026 12:00",
-      "cves": [
-        "CVE-2026-118148"
+        "CVE-2026-139934",
+        "CVE-2026-145693"
       ],
       "vendor": "Microsoft"
     },
     {
-      "title": "Ivanti corrige falhas críticas em ITSM e Virtual Traffic Manager",
+      "title": "Falha crítica no IIS é explorada em mais de 200 organizações",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A falha CVE-2026-142748, de nota 9,8, permite execução remota de código sem autenticação em servidores Microsoft Internet Information Services com o ASP.NET habilitado. A exploração começou em menos de 24 horas depois da divulgação pública e atingiu cerca de 400 servidores IIS em 200 organizações, com os atacantes confirmando execução de comando. Segundo a Microsoft, um atacante sem autenticação envia requisição especialmente construída a uma aplicação ASP.NET sobre o .NET Framework que permita compilação em tempo de execução. A exploração roda código com a permissão da aplicação web atingida e não exige interação do usuário. Aplicações em .NET 5 ou superior e em .NET Core não são afetadas.",
+      "link": "https://boletimsec.com/falha-critica-no-iis-e-explorada-em-mais-de-200-organizacoes/",
+      "published": "10/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendor": "Microsoft"
+    },
+    {
+      "title": "Falhas críticas no Fortinet expõem 3.100 hosts na internet",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Ivanti divulgou seis vulnerabilidades em seus produtos IT Service Management (ITSM) e Virtual Traffic Manager (VTM) em 8 de dezembro de 2026. Duas são críticas: uma permite que um atacante remoto execute código em um servidor ITSM afetado sem autenticação, e a outra possibilita que um atacante não autenticado obtenha acesso administrativo total ao VTM. As outras quatro são de alta severidade. A Ivanti afirmou não ter conhecimento, no momento da divulgação, de clientes explorados por meio dessas falhas. A falha mais grave no aviso do ITSM é a CVE-2026-126124, com pontuação CVSS máxima de 10.0.",
-      "link": "https://www.cisoadvisor.com.br/ivanti-corrige-falhas-criticas-em-itsm-e-virtual-traffic-manager/",
-      "published": "09/12/2026 12:00",
-      "cves": [
-        "CVE-2026-126124"
-      ],
-      "vendor": "Ivanti"
+      "summary": "Duas vulnerabilidades críticas do Fortinet podem permitir que atacantes remotos executem código ou comandos em appliances FortiAnalyzer e FortiManager vulneráveis sem autenticação. A Censys identificou 3.065 hosts rodando os produtos na internet pública até 8 de dezembro de 2026. Cerca de metade tinha ao menos uma das duas portas TCP relevantes aberta, mas a varredura não conseguiu estabelecer quantos hosts estavam vulneráveis. A Fortinet publicou as falhas em 10 de novembro, junto com um terceiro problema crítico que pode fazer um appliance afetado enviar requisições em nome do atacante.",
+      "link": "https://www.cisoadvisor.com.br/falhas-criticas-no-fortinet-expoem-3-100-hosts-na-internet/",
+      "published": "10/12/2026 12:00",
+      "cves": [],
+      "vendor": "Fortinet"
     },
     {
-      "title": "Falha crítica no ManageEngine Applications dá acesso a credenciais armazenadas",
+      "title": "Cisco alerta para falha crítica no Secure Email Gateway",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Cisco alertou que atacantes estão explorando uma vulnerabilidade crítica para obter controle total de appliances Cisco Secure Email Gateway. Os ataques envolvem o envio de e-mails especialmente preparados, com código escondido nos cabeçalhos SMTP. O gateway não trata os cabeçalhos de forma adequada, o que permite a um atacante executar comandos no sistema operacional subjacente com privilégios de root. A Cisco publicou atualizações de segurança para corrigir o problema, rastreado como CVE-2026-131530. O Secure Email Gateway, antes conhecido como Email Security Appliance, é um appliance virtual e de hardware para filtrar tráfego de e-mail contra diversos tipos de ameaças.",
+      "link": "https://www.cisoadvisor.com.br/cisco-alerta-para-falha-critica-no-secure-email-gateway/",
+      "published": "10/12/2026 12:00",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "vendor": "Cisco"
+    },
+    {
+      "title": "Vulnerabilidades no FortiManager permitem execução de código",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A ManageEngine corrigiu uma vulnerabilidade no Applications Manager que deixa um atacante executar comandos do sistema operacional no servidor sem fazer login. Identificada como CVE-2026-121827, ela também abre caminho para a leitura de credenciais armazenadas e das configurações do produto. O defeito está em um serviço de gerenciamento que aceita requisições de rede sem verificar quem as enviou. O software abria um management socket, o ponto de rede que recebe requisições de administração, em todas as interfaces, e processava o que chegava sem exigir autenticação.",
-      "link": "https://boletimsec.com/falha-critica-no-manageengine-applications-da-acesso-a-credenciais-armazenadas/",
-      "published": "09/12/2026 12:00",
+      "summary": "Duas falhas críticas no FortiManager e no FortiAnalyzer permitem que um atacante remoto execute código ou comando nos aparelhos sem fazer login. Uma medição de exposição encontrou 3.065 equipamentos desses dois produtos alcançáveis pela internet pública, e cerca de metade tinha aberta ao menos uma das duas portas usadas pelas falhas. A CVE-2026-126261, de nota 9,0, está no serviço FGFM do FortiManager, na porta TCP 541. É falha de autorização que permite rodar código antes de o FortiManager verificar a senha de registro. O FGFM é o protocolo que ele usa para conversar com os FortiGate que administra, o que põe a falha no canal de gerência do parque de firewalls.",
+      "link": "https://boletimsec.com/vulnerabilidades-no-fortimanager-permitem-execucao-de-codigo/",
+      "published": "10/12/2026 12:00",
       "cves": [
-        "CVE-2026-121827"
+        "CVE-2026-126261"
       ],
-      "vendor": null
-    },
-    {
-      "title": "Cibercriminosos usam leitor de PDF para roubar dados Chrome",
-      "source": "BoletimSec Notícias",
-      "priority": "Média",
-      "category": "identity",
-      "summary": "Uma campanha de malware para Windows batizada de QuartzLine usou um leitor de PDF funcional para disfarçar um instalador que roubou o histórico de navegação do Chrome. O visualizador abria documentos normalmente, enquanto um processo em segundo plano se passava por verificador de atualizações. O instalador chegou pelo fluxo normal de download do Chrome e ao menos uma amostra trazia assinatura digital válida. O nome interno do arquivo, fielddesk.exe, não batia com a marca QuartzLine. O caso lembra a campanha do editor TamperedChef, com uma diferença: a coleta mirou registros de navegação em vez das senhas salvas.",
-      "link": "https://boletimsec.com/cibercriminosos-usam-leitor-de-pdf-para-roubar-dados-chrome/",
-      "published": "09/12/2026 12:00",
-      "cves": [],
-      "vendor": "Windows"
+      "vendor": "FortiManager"
     }
   ]
 }
