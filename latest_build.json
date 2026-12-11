@@ -1,71 +1,72 @@
 {
-  "generated_at": "2026-12-10T12:00:00.135430-03:00",
-  "theme": "Cloud, DevSecOps e Supply Chain",
+  "generated_at": "2026-12-11T12:00:00.028077-03:00",
+  "theme": "Top da Semana",
   "items_count": 5,
   "items": [
     {
-      "title": "1.329 patches, recorde anual da Microsoft",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Microsoft encerrou 2026 com o maior Patch Tuesday de sua história, corrigindo 1.329 vulnerabilidades em dezembro, segundo o levantamento da Qualys. O total do ano supera 6.600 correções, mais de cinco vezes o recorde anterior, de 2020. A edição de dezembro inclui 108 falhas críticas e 1.220 de severidade importante, além de quatro zero-days, dois deles sob exploração ativa: uma elevação de privilégio no Azure API Management que expõe segredos do Key Vault (CVE-2026-139934) e uma falha de spoofing no Outlook Web Access do Exchange Server que permite sequestro de sessão (CVE-2026-145693), a mesma divulgada pela Microsoft na segunda-feira.",
-      "link": "https://www.cisoadvisor.com.br/patch-tuesday-dezembro-1329-falhas-recorde-microsoft/",
-      "published": "10/12/2026 12:00",
-      "cves": [
-        "CVE-2026-139934",
-        "CVE-2026-145693"
-      ],
-      "vendor": "Microsoft"
-    },
-    {
-      "title": "Falha crítica no IIS é explorada em mais de 200 organizações",
+      "title": "Cibercriminosos exploram falha no gateway de e-mail da Cisco",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A falha CVE-2026-142748, de nota 9,8, permite execução remota de código sem autenticação em servidores Microsoft Internet Information Services com o ASP.NET habilitado. A exploração começou em menos de 24 horas depois da divulgação pública e atingiu cerca de 400 servidores IIS em 200 organizações, com os atacantes confirmando execução de comando. Segundo a Microsoft, um atacante sem autenticação envia requisição especialmente construída a uma aplicação ASP.NET sobre o .NET Framework que permita compilação em tempo de execução. A exploração roda código com a permissão da aplicação web atingida e não exige interação do usuário. Aplicações em .NET 5 ou superior e em .NET Core não são afetadas.",
-      "link": "https://boletimsec.com/falha-critica-no-iis-e-explorada-em-mais-de-200-organizacoes/",
-      "published": "10/12/2026 12:00",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "vendor": "Microsoft"
-    },
-    {
-      "title": "Falhas críticas no Fortinet expõem 3.100 hosts na internet",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Duas vulnerabilidades críticas do Fortinet podem permitir que atacantes remotos executem código ou comandos em appliances FortiAnalyzer e FortiManager vulneráveis sem autenticação. A Censys identificou 3.065 hosts rodando os produtos na internet pública até 8 de dezembro de 2026. Cerca de metade tinha ao menos uma das duas portas TCP relevantes aberta, mas a varredura não conseguiu estabelecer quantos hosts estavam vulneráveis. A Fortinet publicou as falhas em 10 de novembro, junto com um terceiro problema crítico que pode fazer um appliance afetado enviar requisições em nome do atacante.",
-      "link": "https://www.cisoadvisor.com.br/falhas-criticas-no-fortinet-expoem-3-100-hosts-na-internet/",
-      "published": "10/12/2026 12:00",
-      "cves": [],
-      "vendor": "Fortinet"
-    },
-    {
-      "title": "Cisco alerta para falha crítica no Secure Email Gateway",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Cisco alertou que atacantes estão explorando uma vulnerabilidade crítica para obter controle total de appliances Cisco Secure Email Gateway. Os ataques envolvem o envio de e-mails especialmente preparados, com código escondido nos cabeçalhos SMTP. O gateway não trata os cabeçalhos de forma adequada, o que permite a um atacante executar comandos no sistema operacional subjacente com privilégios de root. A Cisco publicou atualizações de segurança para corrigir o problema, rastreado como CVE-2026-131530. O Secure Email Gateway, antes conhecido como Email Security Appliance, é um appliance virtual e de hardware para filtrar tráfego de e-mail contra diversos tipos de ameaças.",
-      "link": "https://www.cisoadvisor.com.br/cisco-alerta-para-falha-critica-no-secure-email-gateway/",
-      "published": "10/12/2026 12:00",
+      "summary": "A Cisco publicou atualizações de segurança para uma falha crítica no Secure Email Gateway que está sob exploração ativa. A vulnerabilidade, identificada como CVE-2026-131530, permite que um atacante remoto e sem autenticação injete código arbitrário e execute comandos com privilégio de root no sistema operacional do equipamento. A falha é de injeção de código e está no motor antispam do software AsyncOS, por proteção insuficiente na lógica que interpreta os cabeçalhos das mensagens. Segundo o aviso da fabricante, o atacante explora o problema enviando um e-mail preparado que carrega código escondido em determinados cabeçalhos SMTP.",
+      "link": "https://boletimsec.com/cibercriminosos-exploram-falha-no-gateway-de-e-mail-da-cisco/",
+      "published": "11/12/2026 12:00",
       "cves": [
         "CVE-2026-131530"
       ],
       "vendor": "Cisco"
     },
     {
-      "title": "Vulnerabilidades no FortiManager permitem execução de código",
+      "title": "F5 confirma exploração de falha crítica no BIG-IP APM",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A F5 confirmou que atacantes exploraram uma falha crítica de execução remota de código no BIG-IP Access Policy Manager (APM). A vulnerabilidade, rastreada como CVE-2026-145717 , permite que um atacante remoto execute código sem autenticação quando o APM está habilitado e um perfil de Virtual Desktop Infrastructure (VDI) está configurado. A F5 divulgou a falha em 9 de dezembro de 2026 e publicou hotfixes de engenharia para as versões afetadas. No aviso de segurança K000163963, a empresa afirmou ter visto evidências em dispositivos comprometidos, mas não informou quantos sistemas foram afetados nem quem está por trás dos ataques.",
+      "link": "https://www.cisoadvisor.com.br/f5-confirma-exploracao-de-falha-critica-no-big-ip-apm/",
+      "published": "11/12/2026 12:00",
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "Apache corrige falha crítica no módulo HTTP/2 com execução remota",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Duas falhas críticas no FortiManager e no FortiAnalyzer permitem que um atacante remoto execute código ou comando nos aparelhos sem fazer login. Uma medição de exposição encontrou 3.065 equipamentos desses dois produtos alcançáveis pela internet pública, e cerca de metade tinha aberta ao menos uma das duas portas usadas pelas falhas. A CVE-2026-126261, de nota 9,0, está no serviço FGFM do FortiManager, na porta TCP 541. É falha de autorização que permite rodar código antes de o FortiManager verificar a senha de registro. O FGFM é o protocolo que ele usa para conversar com os FortiGate que administra, o que põe a falha no canal de gerência do parque de firewalls.",
-      "link": "https://boletimsec.com/vulnerabilidades-no-fortimanager-permitem-execucao-de-codigo/",
-      "published": "10/12/2026 12:00",
+      "summary": "A Apache Software Foundation lançou o Apache HTTP Server 2.4.72 com a correção de 14 vulnerabilidades, entre elas uma falha crítica no módulo que trata o tráfego HTTP/2. A CVE-2026-137827 permite que um atacante remoto corrompa a memória do servidor, derrube um dos processos filhos e, em cenário possível, execute código no sistema. O problema está no mod_http2. O HTTP/2 permite que um cliente envie várias requisições em paralelo em uma única conexão, e o módulo falha ao coordenar esse trabalho quando as requisições chegam a um recurso que faz o servidor buscar o nome associado ao endereço IP do cliente. A falha corrompe a heap, área de memória usada durante a execução.",
+      "link": "https://boletimsec.com/apache-corrige-falha-critica-no-modulo-http-2-com-execucao-remota/",
+      "published": "11/12/2026 12:00",
       "cves": [
-        "CVE-2026-126261"
+        "CVE-2026-137827"
       ],
-      "vendor": "FortiManager"
+      "vendor": null
+    },
+    {
+      "title": "Palo Alto alerta para exploração que derruba firewalls PAN-OS",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Palo Alto Networks afirmou ter observado tentativas de exploração da CVE-2026-0342 , vulnerabilidade de alta severidade no PAN-OS que pode forçar firewalls a reiniciar e entrar em modo de manutenção. O aviso de 9 de dezembro diz que as tentativas miravam dispositivos sem patch e sem mitigações. A empresa atribuiu nota CVSS 8.3 e urgência de resposta máxima ao problema, mas não informou quantas tentativas tiveram sucesso. O PAN-OS não verifica corretamente assinaturas digitais em sua implementação de Security Assertion Markup Language (SAML), padrão que permite a um serviço contar com um provedor de identidade para o login.",
+      "link": "https://www.cisoadvisor.com.br/palo-alto-alerta-para-exploracao-que-derruba-firewalls-pan-os/",
+      "published": "11/12/2026 12:00",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "vendor": "Palo Alto"
+    },
+    {
+      "title": "Exploração automatizada no IIS horas após patch da Microsoft",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Kaspersky registrou uma onda de ataques cibernéticos provavelmente automatizados por IA contra organizações em todo o mundo, iniciada cerca de 24 horas depois de a Microsoft publicar a correção para uma falha no Internet Information Services (IIS). A campanha explora a CVE-2026-142748, conhecida como NemesIIS, corrigida no Patch Tuesday de 8 de dezembro, e foi observada em mais de mil organizações a partir das 9h UTC de 9 de dezembro, segundo o relatório da equipe de pesquisa de ameaças da Kaspersky. A falha não exige senha nem ação do usuário e afeta configurações padrão de servidores.",
+      "link": "https://www.cisoadvisor.com.br/ataques-automatizados-falha-iis-patch-microsoft/",
+      "published": "11/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendor": "Microsoft"
     }
   ]
 }
