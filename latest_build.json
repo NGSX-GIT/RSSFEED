@@ -1,72 +1,64 @@
 {
-  "generated_at": "2026-12-11T12:00:00.028077-03:00",
-  "theme": "Top da Semana",
+  "generated_at": "2026-12-12T12:00:00.145635-03:00",
+  "theme": "Leitura Curada",
   "items_count": 5,
   "items": [
     {
-      "title": "Cibercriminosos exploram falha no gateway de e-mail da Cisco",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Cisco publicou atualizações de segurança para uma falha crítica no Secure Email Gateway que está sob exploração ativa. A vulnerabilidade, identificada como CVE-2026-131530, permite que um atacante remoto e sem autenticação injete código arbitrário e execute comandos com privilégio de root no sistema operacional do equipamento. A falha é de injeção de código e está no motor antispam do software AsyncOS, por proteção insuficiente na lógica que interpreta os cabeçalhos das mensagens. Segundo o aviso da fabricante, o atacante explora o problema enviando um e-mail preparado que carrega código escondido em determinados cabeçalhos SMTP.",
-      "link": "https://boletimsec.com/cibercriminosos-exploram-falha-no-gateway-de-e-mail-da-cisco/",
-      "published": "11/12/2026 12:00",
-      "cves": [
-        "CVE-2026-131530"
-      ],
-      "vendor": "Cisco"
-    },
-    {
-      "title": "F5 confirma exploração de falha crítica no BIG-IP APM",
+      "title": "TrendAI reforça alerta sobre exploração de falhas da Microsoft",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A F5 confirmou que atacantes exploraram uma falha crítica de execução remota de código no BIG-IP Access Policy Manager (APM). A vulnerabilidade, rastreada como CVE-2026-145717 , permite que um atacante remoto execute código sem autenticação quando o APM está habilitado e um perfil de Virtual Desktop Infrastructure (VDI) está configurado. A F5 divulgou a falha em 9 de dezembro de 2026 e publicou hotfixes de engenharia para as versões afetadas. No aviso de segurança K000163963, a empresa afirmou ter visto evidências em dispositivos comprometidos, mas não informou quantos sistemas foram afetados nem quem está por trás dos ataques.",
-      "link": "https://www.cisoadvisor.com.br/f5-confirma-exploracao-de-falha-critica-no-big-ip-apm/",
-      "published": "11/12/2026 12:00",
-      "cves": [
-        "CVE-2026-145717"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "Apache corrige falha crítica no módulo HTTP/2 com execução remota",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Apache Software Foundation lançou o Apache HTTP Server 2.4.72 com a correção de 14 vulnerabilidades, entre elas uma falha crítica no módulo que trata o tráfego HTTP/2. A CVE-2026-137827 permite que um atacante remoto corrompa a memória do servidor, derrube um dos processos filhos e, em cenário possível, execute código no sistema. O problema está no mod_http2. O HTTP/2 permite que um cliente envie várias requisições em paralelo em uma única conexão, e o módulo falha ao coordenar esse trabalho quando as requisições chegam a um recurso que faz o servidor buscar o nome associado ao endereço IP do cliente. A falha corrompe a heap, área de memória usada durante a execução.",
-      "link": "https://boletimsec.com/apache-corrige-falha-critica-no-modulo-http-2-com-execucao-remota/",
-      "published": "11/12/2026 12:00",
-      "cves": [
-        "CVE-2026-137827"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "Palo Alto alerta para exploração que derruba firewalls PAN-OS",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Palo Alto Networks afirmou ter observado tentativas de exploração da CVE-2026-0342 , vulnerabilidade de alta severidade no PAN-OS que pode forçar firewalls a reiniciar e entrar em modo de manutenção. O aviso de 9 de dezembro diz que as tentativas miravam dispositivos sem patch e sem mitigações. A empresa atribuiu nota CVSS 8.3 e urgência de resposta máxima ao problema, mas não informou quantas tentativas tiveram sucesso. O PAN-OS não verifica corretamente assinaturas digitais em sua implementação de Security Assertion Markup Language (SAML), padrão que permite a um serviço contar com um provedor de identidade para o login.",
-      "link": "https://www.cisoadvisor.com.br/palo-alto-alerta-para-exploracao-que-derruba-firewalls-pan-os/",
-      "published": "11/12/2026 12:00",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "vendor": "Palo Alto"
-    },
-    {
-      "title": "Exploração automatizada no IIS horas após patch da Microsoft",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Kaspersky registrou uma onda de ataques cibernéticos provavelmente automatizados por IA contra organizações em todo o mundo, iniciada cerca de 24 horas depois de a Microsoft publicar a correção para uma falha no Internet Information Services (IIS). A campanha explora a CVE-2026-142748, conhecida como NemesIIS, corrigida no Patch Tuesday de 8 de dezembro, e foi observada em mais de mil organizações a partir das 9h UTC de 9 de dezembro, segundo o relatório da equipe de pesquisa de ameaças da Kaspersky. A falha não exige senha nem ação do usuário e afeta configurações padrão de servidores.",
-      "link": "https://www.cisoadvisor.com.br/ataques-automatizados-falha-iis-patch-microsoft/",
-      "published": "11/12/2026 12:00",
+      "summary": "A TrendAI, unidade de negócios corporativos da Trend Micro, emitiu um alerta sobre a rápida exploração de vulnerabilidades críticas em tecnologias da Microsoft que afetam ambientes corporativos com Windows Server, Exchange e SharePoint. Segundo o levantamento, ataques contra a falha NemesIIS (CVE-2026-142748) começaram apenas 15 horas após a liberação do patch oficial.",
+      "link": "https://www.cisoadvisor.com.br/trendai-reforca-alerta-sobre-exploracao-de-falhas-da-microsoft/",
+      "published": "12/12/2026 12:00",
       "cves": [
         "CVE-2026-142748"
       ],
       "vendor": "Microsoft"
+    },
+    {
+      "title": "Indústria farmacêutica vira alvo de novo grupo de ransomware",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Um grupo de extorsão surgido em novembro reivindicou ataques contra três das maiores farmacêuticas do mundo e colocou Roche, AstraZeneca e AbbVie na mesma lista de seu site de vazamento. O alvo não é a produção, e sim o acervo de dados clínicos e cadastrais do setor. O grupo se apresenta como Inception e opera sem cifragem: os dados são copiados e a ameaça de publicação substitui o bloqueio dos sistemas. Pesquisadores apontam parentesco com o ShinyHunters, coletivo ligado a roubos de dados em nuvem corporativa. O caminho de entrada não passa por falha de software.",
+      "link": "https://boletimsec.com/industria-farmaceutica-vira-alvo-de-novo-grupo-de-ransomware/",
+      "published": "12/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "Nestlé confirma vazamento de dados de funcionários e parceiros",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Nestlé confirmou que terceiros não autorizados acessaram dados da empresa, entre eles informações de funcionários e registros de consumidores e de parceiros de negócio. A companhia suíça de alimentos e bebidas afirmou ter contido o incidente e contratado especialistas externos de segurança para investigar. A divulgação saiu em 10 de dezembro e informa que a empresa está comunicando as autoridades competentes e, quando apropriado, as pessoas afetadas. A Nestlé disse que a operação e a capacidade de atender clientes não foram afetadas, e não explicou por qual caminho os invasores entraram nem detalhou os registros alcançados.",
+      "link": "https://boletimsec.com/nestle-confirma-vazamento-de-dados-de-funcionarios-e-parceiros/",
+      "published": "12/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "02.12.26 Segurança Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "threat",
+      "summary": "Pesquisadores da empresa de cibersegurança ESET divulgaram, nesta terça-feira (1º), a descoberta de um novo malware para Android capaz de transmitir a tela do celular em tempo real sem o consentimento do usuário . Batizada de TZRat, a ameaça também permite que criminosos controlem o aparelho remotamente e roubem senhas e informações financeiras. O malware foi descoberto em 22 de setembro de 2026 e, posteriormente, identificado em celulares na Romênia e nos Emirados Árabes Unidos. Até o momento, não há registros de infecções no Brasil no levantamento da empresa.",
+      "link": "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/",
+      "published": "12/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "01.12.26 Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
+      "source": "Canaltech Segurança",
+      "priority": "Média",
+      "category": "patches",
+      "summary": "Um spyware desenvolvido por uma empresa italiana especializada em tecnologias de vigilância governamental ficou disponível na App Store por cerca de seis meses sem ser detectado pela Apple. O software espião \"UltraMob\" era capaz de acessar conversas do WhatsApp , monitorar a localização dos usuários e gravar áudios pelo microfone do iPhone. A descoberta foi divulgada nesta segunda-feira (30) pela organização italiana de direitos digitais Osservatorio Nessuno em parceria com o portal 404 Media. O aplicativo malicioso esteve disponível na loja oficial da Apple entre abril e setembro de 2026, quando foi removido após uma denúncia dos pesquisadores.",
+      "link": "https://canaltech.com.br/seguranca/spyware-governamental-ficou-seis-meses-na-app-store-e-espionava-ate-o-whatsapp/",
+      "published": "12/12/2026 12:00",
+      "cves": [],
+      "vendor": "Apple"
     }
   ]
 }
