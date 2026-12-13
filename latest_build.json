@@ -1,64 +1,62 @@
 {
-  "generated_at": "2026-12-12T12:00:00.145635-03:00",
-  "theme": "Leitura Curada",
+  "generated_at": "2026-12-13T12:00:00.014963-03:00",
+  "theme": "Radar Geral",
   "items_count": 5,
   "items": [
     {
-      "title": "TrendAI reforça alerta sobre exploração de falhas da Microsoft",
+      "title": "30.11.26 Segurança Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança.",
+      "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
+      "published": "13/12/2026 12:00",
+      "cves": [],
+      "vendor": "Windows"
+    },
+    {
+      "title": "25.11.26 Segurança Black Friday: Amazon e Apple estão entre as marcas mais usadas em golpes",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Amazon, Apple e Netflix estão entre as marcas mais utilizadas por criminosos em golpes que miram consumidores online. Às vésperas da Black Friday, que acontece nesta sexta-feira (27), um levantamento da Kaspersky aponta que as tentativas de phishing que utilizam o nome da Amazon cresceram 411,6% em 2026. Entre janeiro e outubro deste ano, a empresa de cibersegurança bloqueou mais de 19 milhões de tentativas de acesso a páginas fraudulentas que imitavam lojas virtuais, bancos e serviços de pagamento, um aumento de 198,1% em relação ao mesmo período de 2025.",
+      "link": "https://canaltech.com.br/seguranca/black-friday-amazon-e-apple-estao-entre-as-marcas-mais-usadas-em-golpes/",
+      "published": "13/12/2026 12:00",
+      "cves": [],
+      "vendor": "Apple"
+    },
+    {
+      "title": "Falha NemesIIS expõe 527 hosts em 273 organizações",
       "source": "CISO Advisor",
-      "priority": "Alta",
+      "priority": "Baixa",
       "category": "patches",
-      "summary": "A TrendAI, unidade de negócios corporativos da Trend Micro, emitiu um alerta sobre a rápida exploração de vulnerabilidades críticas em tecnologias da Microsoft que afetam ambientes corporativos com Windows Server, Exchange e SharePoint. Segundo o levantamento, ataques contra a falha NemesIIS (CVE-2026-142748) começaram apenas 15 horas após a liberação do patch oficial.",
-      "link": "https://www.cisoadvisor.com.br/trendai-reforca-alerta-sobre-exploracao-de-falhas-da-microsoft/",
-      "published": "12/12/2026 12:00",
-      "cves": [
-        "CVE-2026-142748"
-      ],
+      "summary": "A Hudson Rock descobriu um segundo workspace exposto do NemesIIS com evidências de execução remota bem-sucedida e tentativas automatizadas de restaurar acesso por webshell em centenas de sistemas, segundo o relatório da empresa. O conjunto de dados inclui 25.405 entradas de alvos iniciais e 527 hosts com identidades Windows retidas, distribuídos em 273 organizações associadas a domínios diretos, entre órgãos de governo, universidades e empresas de setores como manufatura, saúde e logística. A Hudson Rock ressalva que os números representam evidência técnica de execução nos registros do operador, não 527 vítimas confirmadas de forma independente, e que os registros são históricos.",
+      "link": "https://www.cisoadvisor.com.br/segundo-workspace-nemesiis-527-hosts-273-organizacoes/",
+      "published": "13/12/2026 12:00",
+      "cves": [],
+      "vendor": "Windows"
+    },
+    {
+      "title": "23.11.26 Segurança Onda de panes em Microsoft, Apple, voos e FBI gera teorias de ciberataque nos EUA",
+      "source": "Canaltech Segurança",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "As últimas semanas foram repletas de turbulências em serviços digitais nos Estados Unidos : o país norte-americano passou por uma série de panes e apagões em Microsoft, Apple e no próprio controle aéreo nacional. A sequência de problemas tão próximos levanta hipóteses de ataque cibernético, mas ainda não há confirmação. A onda de instabilidades começou com o apagão global da Microsoft , entre 12 e 13 de novembro. Na mesma semana, voos foram suspensos em todo o país devido a um problema no sistema de controle de tráfego aéreo. Dias depois, a Apple e até o FBI passaram por problemas.",
+      "link": "https://canaltech.com.br/seguranca/onda-de-panes-em-microsoft-apple-voos-e-fbi-gera-teorias-de-ciberataque-nos-eua/",
+      "published": "13/12/2026 12:00",
+      "cves": [],
       "vendor": "Microsoft"
     },
     {
-      "title": "Indústria farmacêutica vira alvo de novo grupo de ransomware",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Um grupo de extorsão surgido em novembro reivindicou ataques contra três das maiores farmacêuticas do mundo e colocou Roche, AstraZeneca e AbbVie na mesma lista de seu site de vazamento. O alvo não é a produção, e sim o acervo de dados clínicos e cadastrais do setor. O grupo se apresenta como Inception e opera sem cifragem: os dados são copiados e a ameaça de publicação substitui o bloqueio dos sistemas. Pesquisadores apontam parentesco com o ShinyHunters, coletivo ligado a roubos de dados em nuvem corporativa. O caminho de entrada não passa por falha de software.",
-      "link": "https://boletimsec.com/industria-farmaceutica-vira-alvo-de-novo-grupo-de-ransomware/",
-      "published": "12/12/2026 12:00",
-      "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "Nestlé confirma vazamento de dados de funcionários e parceiros",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Nestlé confirmou que terceiros não autorizados acessaram dados da empresa, entre eles informações de funcionários e registros de consumidores e de parceiros de negócio. A companhia suíça de alimentos e bebidas afirmou ter contido o incidente e contratado especialistas externos de segurança para investigar. A divulgação saiu em 10 de dezembro e informa que a empresa está comunicando as autoridades competentes e, quando apropriado, as pessoas afetadas. A Nestlé disse que a operação e a capacidade de atender clientes não foram afetadas, e não explicou por qual caminho os invasores entraram nem detalhou os registros alcançados.",
-      "link": "https://boletimsec.com/nestle-confirma-vazamento-de-dados-de-funcionarios-e-parceiros/",
-      "published": "12/12/2026 12:00",
-      "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "02.12.26 Segurança Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber",
+      "title": "23.11.26 Segurança A ameaça quântica já entrou no radar da cibersegurança",
       "source": "Canaltech Segurança",
       "priority": "Baixa",
       "category": "threat",
-      "summary": "Pesquisadores da empresa de cibersegurança ESET divulgaram, nesta terça-feira (1º), a descoberta de um novo malware para Android capaz de transmitir a tela do celular em tempo real sem o consentimento do usuário . Batizada de TZRat, a ameaça também permite que criminosos controlem o aparelho remotamente e roubem senhas e informações financeiras. O malware foi descoberto em 22 de setembro de 2026 e, posteriormente, identificado em celulares na Romênia e nos Emirados Árabes Unidos. Até o momento, não há registros de infecções no Brasil no levantamento da empresa.",
-      "link": "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/",
-      "published": "12/12/2026 12:00",
+      "summary": "Enquanto grande parte do mercado ainda concentra energia na corrida da inteligência artificial, um risco mais silencioso avança em paralelo. A computação quântica está evoluindo em ritmo acelerado e já começa a exigir uma revisão dos mecanismos de criptografia que protegem governos, bancos e empresas no mundo todo. A computação quântica deixou de ser uma promessa distante. No fim de 2024, o Google apresentou o chip Willow, com 105 qubits , capaz de executar em menos de cinco minutos um teste específico de desempenho que, segundo estimativa da empresa, levaria mais de dez septilhões de anos em um supercomputador clássico.",
+      "link": "https://canaltech.com.br/colunas/a-ameaca-quantica-ja-entrou-no-radar-da-ciberseguranca/",
+      "published": "13/12/2026 12:00",
       "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "01.12.26 Segurança Spyware governamental ficou seis meses na App Store e espionava até o WhatsApp",
-      "source": "Canaltech Segurança",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "Um spyware desenvolvido por uma empresa italiana especializada em tecnologias de vigilância governamental ficou disponível na App Store por cerca de seis meses sem ser detectado pela Apple. O software espião \"UltraMob\" era capaz de acessar conversas do WhatsApp , monitorar a localização dos usuários e gravar áudios pelo microfone do iPhone. A descoberta foi divulgada nesta segunda-feira (30) pela organização italiana de direitos digitais Osservatorio Nessuno em parceria com o portal 404 Media. O aplicativo malicioso esteve disponível na loja oficial da Apple entre abril e setembro de 2026, quando foi removido após uma denúncia dos pesquisadores.",
-      "link": "https://canaltech.com.br/seguranca/spyware-governamental-ficou-seis-meses-na-app-store-e-espionava-ate-o-whatsapp/",
-      "published": "12/12/2026 12:00",
-      "cves": [],
-      "vendor": "Apple"
+      "vendor": "Google"
     }
   ]
 }
