@@ -1,62 +1,66 @@
 {
-  "generated_at": "2026-12-13T12:00:00.014963-03:00",
-  "theme": "Radar Geral",
+  "generated_at": "2026-12-14T12:00:00.052939-03:00",
+  "theme": "Panorama Executivo",
   "items_count": 5,
   "items": [
     {
-      "title": "30.11.26 Segurança Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança.",
-      "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
-      "published": "13/12/2026 12:00",
-      "cves": [],
-      "vendor": "Windows"
-    },
-    {
-      "title": "25.11.26 Segurança Black Friday: Amazon e Apple estão entre as marcas mais usadas em golpes",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "Amazon, Apple e Netflix estão entre as marcas mais utilizadas por criminosos em golpes que miram consumidores online. Às vésperas da Black Friday, que acontece nesta sexta-feira (27), um levantamento da Kaspersky aponta que as tentativas de phishing que utilizam o nome da Amazon cresceram 411,6% em 2026. Entre janeiro e outubro deste ano, a empresa de cibersegurança bloqueou mais de 19 milhões de tentativas de acesso a páginas fraudulentas que imitavam lojas virtuais, bancos e serviços de pagamento, um aumento de 198,1% em relação ao mesmo período de 2025.",
-      "link": "https://canaltech.com.br/seguranca/black-friday-amazon-e-apple-estao-entre-as-marcas-mais-usadas-em-golpes/",
-      "published": "13/12/2026 12:00",
-      "cves": [],
-      "vendor": "Apple"
-    },
-    {
-      "title": "Falha NemesIIS expõe 527 hosts em 273 organizações",
-      "source": "CISO Advisor",
-      "priority": "Baixa",
+      "title": "Ataques ao IIS chegam a 3.200 servidores e nova falha entra na mira",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
       "category": "patches",
-      "summary": "A Hudson Rock descobriu um segundo workspace exposto do NemesIIS com evidências de execução remota bem-sucedida e tentativas automatizadas de restaurar acesso por webshell em centenas de sistemas, segundo o relatório da empresa. O conjunto de dados inclui 25.405 entradas de alvos iniciais e 527 hosts com identidades Windows retidas, distribuídos em 273 organizações associadas a domínios diretos, entre órgãos de governo, universidades e empresas de setores como manufatura, saúde e logística. A Hudson Rock ressalva que os números representam evidência técnica de execução nos registros do operador, não 527 vítimas confirmadas de forma independente, e que os registros são históricos.",
-      "link": "https://www.cisoadvisor.com.br/segundo-workspace-nemesiis-527-hosts-273-organizacoes/",
-      "published": "13/12/2026 12:00",
-      "cves": [],
-      "vendor": "Windows"
-    },
-    {
-      "title": "23.11.26 Segurança Onda de panes em Microsoft, Apple, voos e FBI gera teorias de ciberataque nos EUA",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "As últimas semanas foram repletas de turbulências em serviços digitais nos Estados Unidos : o país norte-americano passou por uma série de panes e apagões em Microsoft, Apple e no próprio controle aéreo nacional. A sequência de problemas tão próximos levanta hipóteses de ataque cibernético, mas ainda não há confirmação. A onda de instabilidades começou com o apagão global da Microsoft , entre 12 e 13 de novembro. Na mesma semana, voos foram suspensos em todo o país devido a um problema no sistema de controle de tráfego aéreo. Dias depois, a Apple e até o FBI passaram por problemas.",
-      "link": "https://canaltech.com.br/seguranca/onda-de-panes-em-microsoft-apple-voos-e-fbi-gera-teorias-de-ciberataque-nos-eua/",
-      "published": "13/12/2026 12:00",
-      "cves": [],
+      "summary": "A Microsoft já acumula três falhas na mira de atacantes no mesmo conjunto de tecnologias. Duas delas estão sob exploração ativa: a CVE-2026-142748, de nota 9,8, apelidada NemesIIS, que executa código pelo compilador do ASP.NET, e a CVE-2026-105519, de nota 8,1, que contorna restrições de acesso no IIS. A terceira é a CVE-2026-145705, a IIS2Bleed, de nota 7,5, que começou a ser sondada enquanto a NemesIIS passava de 3.200 servidores. A IIS2Bleed é uma leitura fora dos limites no driver HTTP.sys do Windows, que recebe as requisições antes da aplicação. O efeito não é execução de código, e sim vazamento de memória, que pode entregar o conteúdo do web.config.",
+      "link": "https://boletimsec.com/ataques-ao-iis-chegam-a-3-200-servidores-e-nova-falha-entra-na-mira/",
+      "published": "14/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-105519",
+        "CVE-2026-145705"
+      ],
       "vendor": "Microsoft"
     },
     {
-      "title": "23.11.26 Segurança A ameaça quântica já entrou no radar da cibersegurança",
-      "source": "Canaltech Segurança",
-      "priority": "Baixa",
-      "category": "threat",
-      "summary": "Enquanto grande parte do mercado ainda concentra energia na corrida da inteligência artificial, um risco mais silencioso avança em paralelo. A computação quântica está evoluindo em ritmo acelerado e já começa a exigir uma revisão dos mecanismos de criptografia que protegem governos, bancos e empresas no mundo todo. A computação quântica deixou de ser uma promessa distante. No fim de 2024, o Google apresentou o chip Willow, com 105 qubits , capaz de executar em menos de cinco minutos um teste específico de desempenho que, segundo estimativa da empresa, levaria mais de dez septilhões de anos em um supercomputador clássico.",
-      "link": "https://canaltech.com.br/colunas/a-ameaca-quantica-ja-entrou-no-radar-da-ciberseguranca/",
-      "published": "13/12/2026 12:00",
+      "title": "Falhas críticas no orjson expõem cadeia Python",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Pesquisadores da Trail of Bits e da OpenAI divulgaram no dia 10 de dezembro a existência de vulnerabilidades críticas não corrigidas na biblioteca Python orjson . Conforme dados do PyPI Stats, esse pacote registra mais de 238 milhões de downloads mensais e cerca de 3 mil dependências diretas e 17 mil indiretas. De acordo com a nota técnica VU#691395 do CERT/CC e com o relatório da Trail of Bits , os problemas envolvem cinco falhas, registradas sob os códigos abrangendo substituição de chaves por colisão de hash na desserialização, estouros de buffer na serialização e leitura após liberação de memória — sem correção até a versão 3.13.0.",
+      "link": "https://www.cisoadvisor.com.br/falhas-criticas-no-orjson-expoem-cadeia-python/",
+      "published": "14/12/2026 12:00",
       "cves": [],
-      "vendor": "Google"
+      "vendor": null
+    },
+    {
+      "title": "IA acelera descoberta de falhas mais rápido do que empresas corrigem",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Um novo relatório do Instituto de Pesquisa da Capgemini aponta um possível descompasso entre a identificação e a correção de vulnerabilidades à medida que as capacidades de IA de Fronteira avançam, com 85% das organizações preocupadas em não conseguir acompanhar o volume de falhas a gerenciar e corrigir. Segundo o estudo “Frontier AI and cybersecurity: Building machine-speed defense in the agentic era”, aproximadamente dois terços das organizações ainda levam até 48 horas para corrigir vulnerabilidades críticas.",
+      "link": "https://www.cisoadvisor.com.br/ia-acelera-descoberta-de-falhas-mais-rapido-do-que-empresas-corrigem/",
+      "published": "14/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "11 mil modems perdidos em ataque a provedor de Internet",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A VodafoneZiggo informou em 11 de dezembro que a grande interrupção de internet que afetou clientes empresariais em agosto foi causada por um ataque cibernético, e não por uma falha técnica como se acreditava na época. Segundo a empresa, um invasor explorou uma vulnerabilidade zero-day no firmware dos modems, até então desconhecida, e conseguiu executar comandos que tornaram os dispositivos completamente inutilizáveis. A identidade do responsável e o motivo do ataque permanecem desconhecidos, conforme a comunicação da operadora aos clientes. A partir de 23 de agosto, cerca de 2.000 empresas e instituições ficaram sem internet.",
+      "link": "https://www.cisoadvisor.com.br/ataque-modems-ziggo-milhares-empresas-sem-internet/",
+      "published": "14/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "Ataque suspende serviços públicos na República Checa",
+      "source": "CISO Advisor",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "A República Checa suspendeu nesta sexta-feira (11) uma série de serviços governamentais, incluindo a emissão de passaportes, documentos de identidade e carteiras de motorista, após um ataque cibernético ao Ministério do Interior. O ministro do Interior, Lubomir Metnar, afirmou em entrevista coletiva que o ministério detectou na tarde de quinta-feira um ataque incomumente agressivo, o que levou as autoridades a desconectar toda a rede da internet pública como precaução, segundo o relato do caso. O vice-ministro do Interior, Lukas Klucka, disse que a velocidade e o volume da atividade dos hackers foram excepcionais, mas que o ataque foi detectado em estágio inicial.",
+      "link": "https://www.cisoadvisor.com.br/ataque-cibernetico-ministerio-interior-chequia-suspende-passaportes/",
+      "published": "14/12/2026 12:00",
+      "cves": [],
+      "vendor": null
     }
   ]
 }
