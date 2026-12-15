@@ -1,66 +1,70 @@
 {
-  "generated_at": "2026-12-14T12:00:00.052939-03:00",
-  "theme": "Panorama Executivo",
+  "generated_at": "2026-12-15T12:00:00.181350-03:00",
+  "theme": "Patching e CVEs",
   "items_count": 5,
   "items": [
     {
-      "title": "Ataques ao IIS chegam a 3.200 servidores e nova falha entra na mira",
+      "title": "CISA alerta para falha de RCE no Vite explorada em ataques",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Agência de Cibersegurança e Infraestrutura dos EUA (CISA) alertou que atacantes estão explorando uma falha crítica de execução remota de código (RCE) no Vite, ferramenta que desenvolvedores usam para construir e testar aplicações web. A CISA adicionou a CVE-2026-140097 ao seu catálogo de vulnerabilidades exploradas conhecidas (KEV) em 11 de dezembro de 2026 e definiu prazo de 14 de dezembro para agências federais civis agirem. A entrada exige triagem forense e lista o uso em ransomware como desconhecido. A falha tem pontuação CVSS 4.0 de 9,1 em 10.",
+      "link": "https://www.cisoadvisor.com.br/cisa-alerta-para-falha-de-rce-no-vite-explorada-em-ataques/",
+      "published": "15/12/2026 12:00",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "vendor": null
+    },
+    {
+      "title": "Grupo ligado à China explora zero day no SharePoint",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Microsoft já acumula três falhas na mira de atacantes no mesmo conjunto de tecnologias. Duas delas estão sob exploração ativa: a CVE-2026-142748, de nota 9,8, apelidada NemesIIS, que executa código pelo compilador do ASP.NET, e a CVE-2026-105519, de nota 8,1, que contorna restrições de acesso no IIS. A terceira é a CVE-2026-145705, a IIS2Bleed, de nota 7,5, que começou a ser sondada enquanto a NemesIIS passava de 3.200 servidores. A IIS2Bleed é uma leitura fora dos limites no driver HTTP.sys do Windows, que recebe as requisições antes da aplicação. O efeito não é execução de código, e sim vazamento de memória, que pode entregar o conteúdo do web.config.",
-      "link": "https://boletimsec.com/ataques-ao-iis-chegam-a-3-200-servidores-e-nova-falha-entra-na-mira/",
-      "published": "14/12/2026 12:00",
+      "summary": "Um grupo de espionagem suspeito de ligação com a China, batizado de Plume Castle, explorou uma falha no SharePoint Server da Microsoft como zero day por dois meses antes da correção. As intrusões, de vários meses, atingiram empresas de telecomunicações, aeroespacial e outros setores na América do Norte e na Europa, com roubo de propriedade intelectual. A falha é a CVE-2026-56164, de nota 5,3, corrigida no pacote de julho. No início do ano o grupo já teria executado código direto na memória do SharePoint por outra brecha, sem gravar arquivos em disco. Quando a Microsoft restringiu a desserialização, em maio, os atacantes voltaram pela nova falha para recolocar o malware na memória.",
+      "link": "https://boletimsec.com/grupo-ligado-a-china-explora-zero-day-no-sharepoint/",
+      "published": "15/12/2026 12:00",
       "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-105519",
-        "CVE-2026-145705"
+        "CVE-2026-56164"
       ],
       "vendor": "Microsoft"
     },
     {
-      "title": "Falhas críticas no orjson expõem cadeia Python",
+      "title": "Zero-day no iPhone expõe dados privados entre apps",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Pesquisadores da Trail of Bits e da OpenAI divulgaram no dia 10 de dezembro a existência de vulnerabilidades críticas não corrigidas na biblioteca Python orjson . Conforme dados do PyPI Stats, esse pacote registra mais de 238 milhões de downloads mensais e cerca de 3 mil dependências diretas e 17 mil indiretas. De acordo com a nota técnica VU#691395 do CERT/CC e com o relatório da Trail of Bits , os problemas envolvem cinco falhas, registradas sob os códigos abrangendo substituição de chaves por colisão de hash na desserialização, estouros de buffer na serialização e leitura após liberação de memória — sem correção até a versão 3.13.0.",
-      "link": "https://www.cisoadvisor.com.br/falhas-criticas-no-orjson-expoem-cadeia-python/",
-      "published": "14/12/2026 12:00",
+      "summary": "Uma vulnerabilidade zero-day no iPhone chamada Hotd0g afeta do iOS 15.0 ao iOS 27.3 RC e permite que apps maliciosos leiam e modifiquem arquivos normalmente protegidos de outros aplicativos, segundo o pesquisador de segurança Simon Münch (lostfnm). Até 14 de dezembro, não havia patch da Apple nem identificador CVE confirmado para o Hotd0g, e a divulgação pública não estabelece que atacantes tenham usado a falha contra donos de iPhone. Cada app de iPhone roda dentro de um sandbox, conjunto de regras que limita quais arquivos e serviços do sistema ele pode acessar.",
+      "link": "https://www.cisoadvisor.com.br/zero-day-no-iphone-expoe-dados-privados-entre-apps/",
+      "published": "15/12/2026 12:00",
       "cves": [],
-      "vendor": null
+      "vendor": "Apple"
     },
     {
-      "title": "IA acelera descoberta de falhas mais rápido do que empresas corrigem",
-      "source": "CISO Advisor",
-      "priority": "Alta",
+      "title": "Ataque com IA explora falha no IIS e atinge NASA e agências dos EUA",
+      "source": "BoletimSec Notícias",
+      "priority": "Média",
       "category": "patches",
-      "summary": "Um novo relatório do Instituto de Pesquisa da Capgemini aponta um possível descompasso entre a identificação e a correção de vulnerabilidades à medida que as capacidades de IA de Fronteira avançam, com 85% das organizações preocupadas em não conseguir acompanhar o volume de falhas a gerenciar e corrigir. Segundo o estudo “Frontier AI and cybersecurity: Building machine-speed defense in the agentic era”, aproximadamente dois terços das organizações ainda levam até 48 horas para corrigir vulnerabilidades críticas.",
-      "link": "https://www.cisoadvisor.com.br/ia-acelera-descoberta-de-falhas-mais-rapido-do-que-empresas-corrigem/",
-      "published": "14/12/2026 12:00",
-      "cves": [],
-      "vendor": null
+      "summary": "Atacantes que usavam uma ferramenta de invasão guiada por inteligência artificial chegaram a servidores do governo dos Estados Unidos pela NemesIIS, a CVE-2026-142748, falha de nota 9,8 no IIS da Microsoft. Segundo dados revisados pela Reuters, entre os domínios invadidos estavam os da NASA, do Departamento de Energia e do Serviço Nacional de Parques. A falha atinge servidores IIS com ASP.NET clássico sobre o .NET Framework. Uma única requisição montada para isso executa código no servidor, sem senha e sem clique de usuário, e até uma instalação nova do Windows com IIS e ASP.NET ativados ficava exposta. A Microsoft recebeu o relato em 2 de dezembro e corrigiu a falha seis dias depois.",
+      "link": "https://boletimsec.com/ataque-com-ia-explora-falha-no-iis-e-atinge-nasa-e-agencias-dos-eua/",
+      "published": "15/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendor": "Microsoft"
     },
     {
-      "title": "11 mil modems perdidos em ataque a provedor de Internet",
+      "title": "Onda de ataques atinge governos da França e dos EUA",
       "source": "CISO Advisor",
-      "priority": "Alta",
+      "priority": "Média",
       "category": "patches",
-      "summary": "A VodafoneZiggo informou em 11 de dezembro que a grande interrupção de internet que afetou clientes empresariais em agosto foi causada por um ataque cibernético, e não por uma falha técnica como se acreditava na época. Segundo a empresa, um invasor explorou uma vulnerabilidade zero-day no firmware dos modems, até então desconhecida, e conseguiu executar comandos que tornaram os dispositivos completamente inutilizáveis. A identidade do responsável e o motivo do ataque permanecem desconhecidos, conforme a comunicação da operadora aos clientes. A partir de 23 de agosto, cerca de 2.000 empresas e instituições ficaram sem internet.",
-      "link": "https://www.cisoadvisor.com.br/ataque-modems-ziggo-milhares-empresas-sem-internet/",
-      "published": "14/12/2026 12:00",
-      "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "Ataque suspende serviços públicos na República Checa",
-      "source": "CISO Advisor",
-      "priority": "Baixa",
-      "category": "identity",
-      "summary": "A República Checa suspendeu nesta sexta-feira (11) uma série de serviços governamentais, incluindo a emissão de passaportes, documentos de identidade e carteiras de motorista, após um ataque cibernético ao Ministério do Interior. O ministro do Interior, Lubomir Metnar, afirmou em entrevista coletiva que o ministério detectou na tarde de quinta-feira um ataque incomumente agressivo, o que levou as autoridades a desconectar toda a rede da internet pública como precaução, segundo o relato do caso. O vice-ministro do Interior, Lukas Klucka, disse que a velocidade e o volume da atividade dos hackers foram excepcionais, mas que o ataque foi detectado em estágio inicial.",
-      "link": "https://www.cisoadvisor.com.br/ataque-cibernetico-ministerio-interior-chequia-suspende-passaportes/",
-      "published": "14/12/2026 12:00",
-      "cves": [],
-      "vendor": null
+      "summary": "Uma nova onda de ataques cibernéticos, muitos deles impulsionados por inteligência artificial, atingiu órgãos como a NASA, o Departamento de Energia, o Escritório de Patentes e quase 80 outras agências federais, estaduais e locais dos Estados Unidos, segundo dados revisados pela Reuters . Os ataques exploraram o CVE-2026-142748, falha no Internet Information Services (IIS) da Microsoft corrigida em 8 de dezembro. A agência não conseguiu apurar de imediato a severidade das intrusões, cujas vítimas são relatadas pela primeira vez. As invasões foram detectadas pelas empresas SocRadar, Hudson Rock e Infrawatch depois que os hackers expuseram inadvertidamente seus dados à internet.",
+      "link": "https://www.cisoadvisor.com.br/onda-ataques-ia-nasa-energia-agencias-eua-franca/",
+      "published": "15/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendor": "Microsoft"
     }
   ]
 }
