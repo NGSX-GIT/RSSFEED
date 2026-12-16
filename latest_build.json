@@ -1,70 +1,68 @@
 {
-  "generated_at": "2026-12-15T12:00:00.181350-03:00",
-  "theme": "Patching e CVEs",
+  "generated_at": "2026-12-16T12:00:00.090950-03:00",
+  "theme": "Phishing e Identidade",
   "items_count": 5,
   "items": [
     {
-      "title": "CISA alerta para falha de RCE no Vite explorada em ataques",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Agência de Cibersegurança e Infraestrutura dos EUA (CISA) alertou que atacantes estão explorando uma falha crítica de execução remota de código (RCE) no Vite, ferramenta que desenvolvedores usam para construir e testar aplicações web. A CISA adicionou a CVE-2026-140097 ao seu catálogo de vulnerabilidades exploradas conhecidas (KEV) em 11 de dezembro de 2026 e definiu prazo de 14 de dezembro para agências federais civis agirem. A entrada exige triagem forense e lista o uso em ransomware como desconhecido. A falha tem pontuação CVSS 4.0 de 9,1 em 10.",
-      "link": "https://www.cisoadvisor.com.br/cisa-alerta-para-falha-de-rce-no-vite-explorada-em-ataques/",
-      "published": "15/12/2026 12:00",
-      "cves": [
-        "CVE-2026-140097"
-      ],
-      "vendor": null
-    },
-    {
-      "title": "Grupo ligado à China explora zero day no SharePoint",
+      "title": "Trend Micro confirma vazamento de senhas após ataque pelo NemesIIS",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Um grupo de espionagem suspeito de ligação com a China, batizado de Plume Castle, explorou uma falha no SharePoint Server da Microsoft como zero day por dois meses antes da correção. As intrusões, de vários meses, atingiram empresas de telecomunicações, aeroespacial e outros setores na América do Norte e na Europa, com roubo de propriedade intelectual. A falha é a CVE-2026-56164, de nota 5,3, corrigida no pacote de julho. No início do ano o grupo já teria executado código direto na memória do SharePoint por outra brecha, sem gravar arquivos em disco. Quando a Microsoft restringiu a desserialização, em maio, os atacantes voltaram pela nova falha para recolocar o malware na memória.",
-      "link": "https://boletimsec.com/grupo-ligado-a-china-explora-zero-day-no-sharepoint/",
-      "published": "15/12/2026 12:00",
+      "summary": "A Trend Micro confirmou que um ataque pela NemesIIS, falha crítica no ASP.NET clássico da Microsoft usado em servidores IIS, expôs dados do portal de parceiros da empresa. Entre as informações estavam nome, empresa, e-mail, usuário e senha de acesso ao portal de parte dos clientes. A NemesIIS é a CVE-2026-142748. Apesar do nome, o defeito não fica no IIS em si, e sim no ASP.NET clássico do .NET Framework, e permite executar código no servidor sem login. A Microsoft corrigiu a falha em 8 de dezembro, no mesmo dia em que ela se tornou pública, e confirmou a exploração ativa. A empresa divulgou o caso em 15 de dezembro, num aviso publicado em japonês.",
+      "link": "https://boletimsec.com/trend-micro-confirma-vazamento-de-senhas-apos-ataque-pelo-nemesiis/",
+      "published": "16/12/2026 12:00",
       "cves": [
-        "CVE-2026-56164"
+        "CVE-2026-142748"
       ],
       "vendor": "Microsoft"
     },
     {
-      "title": "Zero-day no iPhone expõe dados privados entre apps",
+      "title": "Trend Micro confirma vazamento após ataque com NemesIIS",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Uma vulnerabilidade zero-day no iPhone chamada Hotd0g afeta do iOS 15.0 ao iOS 27.3 RC e permite que apps maliciosos leiam e modifiquem arquivos normalmente protegidos de outros aplicativos, segundo o pesquisador de segurança Simon Münch (lostfnm). Até 14 de dezembro, não havia patch da Apple nem identificador CVE confirmado para o Hotd0g, e a divulgação pública não estabelece que atacantes tenham usado a falha contra donos de iPhone. Cada app de iPhone roda dentro de um sandbox, conjunto de regras que limita quais arquivos e serviços do sistema ele pode acessar.",
-      "link": "https://www.cisoadvisor.com.br/zero-day-no-iphone-expoe-dados-privados-entre-apps/",
-      "published": "15/12/2026 12:00",
+      "summary": "A Trend Micro divulgou em 15 de dezembro que um ataque explorando o NemesIIS, vulnerabilidade crítica que afeta servidores Microsoft Internet Information Services (IIS) rodando ASP.NET clássico, expôs dados do portal de parceiros pertencentes a alguns clientes. Segundo a empresa, os dados vieram de um servidor IIS afetado e incluíam nomes, nomes de empresas, endereços de e-mail, nomes de usuário e senhas de login do portal. Em seu aviso de violação publicado no Japão, a Trend Micro afirmou ter redefinido todas as senhas afetadas e contatado individualmente os clientes atingidos. Até a divulgação, a empresa não havia confirmado nenhum login não autorizado com as informações expostas.",
+      "link": "https://www.cisoadvisor.com.br/trend-micro-confirma-vazamento-apos-ataque-com-nemesiis/",
+      "published": "16/12/2026 12:00",
       "cves": [],
-      "vendor": "Apple"
-    },
-    {
-      "title": "Ataque com IA explora falha no IIS e atinge NASA e agências dos EUA",
-      "source": "BoletimSec Notícias",
-      "priority": "Média",
-      "category": "patches",
-      "summary": "Atacantes que usavam uma ferramenta de invasão guiada por inteligência artificial chegaram a servidores do governo dos Estados Unidos pela NemesIIS, a CVE-2026-142748, falha de nota 9,8 no IIS da Microsoft. Segundo dados revisados pela Reuters, entre os domínios invadidos estavam os da NASA, do Departamento de Energia e do Serviço Nacional de Parques. A falha atinge servidores IIS com ASP.NET clássico sobre o .NET Framework. Uma única requisição montada para isso executa código no servidor, sem senha e sem clique de usuário, e até uma instalação nova do Windows com IIS e ASP.NET ativados ficava exposta. A Microsoft recebeu o relato em 2 de dezembro e corrigiu a falha seis dias depois.",
-      "link": "https://boletimsec.com/ataque-com-ia-explora-falha-no-iis-e-atinge-nasa-e-agencias-dos-eua/",
-      "published": "15/12/2026 12:00",
-      "cves": [
-        "CVE-2026-142748"
-      ],
       "vendor": "Microsoft"
     },
     {
-      "title": "Onda de ataques atinge governos da França e dos EUA",
+      "title": "Agente de IA explora falha crítica no Citrix NetScaler SVM",
       "source": "CISO Advisor",
-      "priority": "Média",
+      "priority": "Alta",
       "category": "patches",
-      "summary": "Uma nova onda de ataques cibernéticos, muitos deles impulsionados por inteligência artificial, atingiu órgãos como a NASA, o Departamento de Energia, o Escritório de Patentes e quase 80 outras agências federais, estaduais e locais dos Estados Unidos, segundo dados revisados pela Reuters . Os ataques exploraram o CVE-2026-142748, falha no Internet Information Services (IIS) da Microsoft corrigida em 8 de dezembro. A agência não conseguiu apurar de imediato a severidade das intrusões, cujas vítimas são relatadas pela primeira vez. As invasões foram detectadas pelas empresas SocRadar, Hudson Rock e Infrawatch depois que os hackers expuseram inadvertidamente seus dados à internet.",
-      "link": "https://www.cisoadvisor.com.br/onda-ataques-ia-nasa-energia-agencias-eua-franca/",
-      "published": "15/12/2026 12:00",
+      "summary": "A exploração ativa da CVE-2026-141110 foi observada; a vulnerabilidade crítica no Citrix NetScaler Service Virtual Machine (SVM) permite que atacantes contornem verificações de login. A Defused Cyber relatou seis horas de atividade a partir de três endereços IP e disse suspeitar de um agente de IA por trás dela. O relatório não estabelece quantos sistemas foram alvo nem se appliances de clientes foram comprometidos. A Citrix divulgou a falha em 10 de dezembro de 2026 e atribuiu nota de severidade de 9,4 em 10 no CVSS v4.0. O problema permite que alguém sem conta acesse recursos restritos em um appliance vulnerável.",
+      "link": "https://www.cisoadvisor.com.br/agente-de-ia-explora-falha-critica-no-citrix-netscaler-svm/",
+      "published": "16/12/2026 12:00",
+      "cves": [
+        "CVE-2026-141110"
+      ],
+      "vendor": "Citrix"
+    },
+    {
+      "title": "Novo worm usa falha crítica no ASP.NET para infectar servidores IIS",
+      "source": "BoletimSec Notícias",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Um worm que seus autores batizaram de NemesIIS Autohunt explora a CVE-2026-142748, falha crítica no ASP.NET clássico da Microsoft, para achar e infectar sozinho servidores IIS expostos na internet. O Brasil está entre os países que ele pode varrer. A falha, conhecida como NemesIIS, recebeu nota 9,8 de 10. Apesar do nome, o defeito fica no ASP.NET clássico do .NET Framework, não no servidor IIS, e permite executar código sem login, com as permissões da aplicação web atingida. A Microsoft publicou a correção em 8 de dezembro. Pesquisadores divulgaram o worm em 14 de dezembro, seis dias depois do patch.",
+      "link": "https://boletimsec.com/novo-worm-usa-falha-critica-no-asp-net-para-infectar-servidores-iis/",
+      "published": "16/12/2026 12:00",
       "cves": [
         "CVE-2026-142748"
       ],
       "vendor": "Microsoft"
+    },
+    {
+      "title": "Empresa dos EUA é acusada de fornecer zero-days a spyware",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A Anistia Internacional e o Lighthouse Reports acusaram uma empresa de cibersegurança dos Estados Unidos de fornecer exploits zero-day à Intellexa, fabricante do spyware Predator. A empresa, Kryptos Logic, ganhou destaque em 2017 por seu papel na contenção do surto de ransomware WannaCry. Segundo a Anistia, a Intellexa, que vende o Predator a governos, contou com exploits de iOS e Android da Kryptos pelo menos de 2021 a 2024. A Anistia ligou os exploits a ataques confirmados do Predator na Grécia, no Egito e em Angola, com vítimas incluindo o jornalista grego Thanasis Koukakis e o político de oposição egípcio Ahmed Eltantawy.",
+      "link": "https://www.cisoadvisor.com.br/empresa-dos-eua-e-acusada-de-fornecer-zero-days-a-spyware/",
+      "published": "16/12/2026 12:00",
+      "cves": [],
+      "vendor": null
     }
   ]
 }
