@@ -1,68 +1,70 @@
 {
-  "generated_at": "2026-12-16T12:00:00.090950-03:00",
-  "theme": "Phishing e Identidade",
+  "generated_at": "2026-12-17T12:00:00.328398-03:00",
+  "theme": "Cloud, DevSecOps e Supply Chain",
   "items_count": 5,
   "items": [
     {
-      "title": "Trend Micro confirma vazamento de senhas após ataque pelo NemesIIS",
+      "title": "CISA alerta para falhas críticas exploradas no VMware",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Trend Micro confirmou que um ataque pela NemesIIS, falha crítica no ASP.NET clássico da Microsoft usado em servidores IIS, expôs dados do portal de parceiros da empresa. Entre as informações estavam nome, empresa, e-mail, usuário e senha de acesso ao portal de parte dos clientes. A NemesIIS é a CVE-2026-142748. Apesar do nome, o defeito não fica no IIS em si, e sim no ASP.NET clássico do .NET Framework, e permite executar código no servidor sem login. A Microsoft corrigiu a falha em 8 de dezembro, no mesmo dia em que ela se tornou pública, e confirmou a exploração ativa. A empresa divulgou o caso em 15 de dezembro, num aviso publicado em japonês.",
-      "link": "https://boletimsec.com/trend-micro-confirma-vazamento-de-senhas-apos-ataque-pelo-nemesiis/",
-      "published": "16/12/2026 12:00",
+      "summary": "A CISA, agência de cibersegurança dos EUA, incluiu no catálogo de falhas exploradas uma vulnerabilidade crítica no VMware vCenter Server, da Broadcom, e outra no ONLYOFFICE Workspace. Ambas dispensam login e receberam nota 9,8 de 10. A falha do vCenter é a CVE-2026-123903, no vmdir, o diretório do login único, o SSO. Quem alcança esse serviço pela rede passa por cima da autenticação e pode criar contas de administrador. A Broadcom a divulgou em 24 de novembro, sem relato de exploração na época. Segundo pesquisadores, um atacante apoiado por IA, sem autoria atribuída, usou uma prova de conceito pública cinco dias após a divulgação contra um vCenter 8.0.0 exposto e sem patch no Japão.",
+      "link": "https://boletimsec.com/cisa-alerta-para-falhas-criticas-exploradas-no-vmware/",
+      "published": "17/12/2026 12:00",
       "cves": [
-        "CVE-2026-142748"
+        "CVE-2026-123903"
       ],
-      "vendor": "Microsoft"
+      "vendor": "VMware"
     },
     {
-      "title": "Trend Micro confirma vazamento após ataque com NemesIIS",
+      "title": "Oracle corrige 797 vulnerabilidades em atualização de dezembro",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Trend Micro divulgou em 15 de dezembro que um ataque explorando o NemesIIS, vulnerabilidade crítica que afeta servidores Microsoft Internet Information Services (IIS) rodando ASP.NET clássico, expôs dados do portal de parceiros pertencentes a alguns clientes. Segundo a empresa, os dados vieram de um servidor IIS afetado e incluíam nomes, nomes de empresas, endereços de e-mail, nomes de usuário e senhas de login do portal. Em seu aviso de violação publicado no Japão, a Trend Micro afirmou ter redefinido todas as senhas afetadas e contatado individualmente os clientes atingidos. Até a divulgação, a empresa não havia confirmado nenhum login não autorizado com as informações expostas.",
-      "link": "https://www.cisoadvisor.com.br/trend-micro-confirma-vazamento-apos-ataque-com-nemesiis/",
-      "published": "16/12/2026 12:00",
+      "summary": "A Oracle anunciou na terça-feira (15/12) a publicação de 305 novos patches de segurança como parte de sua Atualização Crítica de Segurança (CSPU) de dezembro de 2026. Mais de 160 patches resolvem falhas que podem ser exploradas remotamente sem autenticação. Os avisos também listam 40 patches que corrigem 36 vulnerabilidades de severidade crítica, incluindo a CVE-2026-98432, problema de use-after-free no código de rede IPv4 do kernel do Linux. O Oracle Communications recebeu 110 patches de segurança, incluindo 90 para falhas exploráveis remotamente sem autenticação.",
+      "link": "https://www.cisoadvisor.com.br/oracle-corrige-797-vulnerabilidades-em-atualizacao-de-dezembro/",
+      "published": "17/12/2026 12:00",
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "vendor": "Linux"
+    },
+    {
+      "title": "Google lança modelo para defesa cibernética de ponta",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "O Google DeepMind apresentou ontem o Gemini Titanium, modelo de cibersegurança de fronteira voltado para defesa cibernética, segundo o blog de Raluca Ada Popa, pesquisadora da divisão DeepMind. O modelo está disponível para parceiros aprovados por meio do Fairwind Beacon, nova camada do Fairwind Program, programa de defesa cibernética do Google para parceiros confiáveis, com exigências adicionais de verificação e controles de segurança mais rigorosos. A empresa afirma que o acesso é reservado a operadores de infraestrutura crítica aprovados, governos aliados e provedores autorizados de red team e pesquisa de segurança.",
+      "link": "https://www.cisoadvisor.com.br/google-lanca-gemini-titanium-defesa-cibernetica/",
+      "published": "17/12/2026 12:00",
       "cves": [],
-      "vendor": "Microsoft"
+      "vendor": "Google"
     },
     {
-      "title": "Agente de IA explora falha crítica no Citrix NetScaler SVM",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A exploração ativa da CVE-2026-141110 foi observada; a vulnerabilidade crítica no Citrix NetScaler Service Virtual Machine (SVM) permite que atacantes contornem verificações de login. A Defused Cyber relatou seis horas de atividade a partir de três endereços IP e disse suspeitar de um agente de IA por trás dela. O relatório não estabelece quantos sistemas foram alvo nem se appliances de clientes foram comprometidos. A Citrix divulgou a falha em 10 de dezembro de 2026 e atribuiu nota de severidade de 9,4 em 10 no CVSS v4.0. O problema permite que alguém sem conta acesse recursos restritos em um appliance vulnerável.",
-      "link": "https://www.cisoadvisor.com.br/agente-de-ia-explora-falha-critica-no-citrix-netscaler-svm/",
-      "published": "16/12/2026 12:00",
-      "cves": [
-        "CVE-2026-141110"
-      ],
-      "vendor": "Citrix"
-    },
-    {
-      "title": "Novo worm usa falha crítica no ASP.NET para infectar servidores IIS",
+      "title": "Oracle24Shell permite executar comandos no servidor do Database",
       "source": "BoletimSec Notícias",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Um worm que seus autores batizaram de NemesIIS Autohunt explora a CVE-2026-142748, falha crítica no ASP.NET clássico da Microsoft, para achar e infectar sozinho servidores IIS expostos na internet. O Brasil está entre os países que ele pode varrer. A falha, conhecida como NemesIIS, recebeu nota 9,8 de 10. Apesar do nome, o defeito fica no ASP.NET clássico do .NET Framework, não no servidor IIS, e permite executar código sem login, com as permissões da aplicação web atingida. A Microsoft publicou a correção em 8 de dezembro. Pesquisadores divulgaram o worm em 14 de dezembro, seis dias depois do patch.",
-      "link": "https://boletimsec.com/novo-worm-usa-falha-critica-no-asp-net-para-infectar-servidores-iis/",
-      "published": "16/12/2026 12:00",
+      "summary": "Uma falha crítica no Oracle Database, batizada de Oracle24Shell, permite que um atacante sem usuário nem senha no banco execute comandos no sistema operacional do servidor. A falha é a CVE-2026-127507 e recebeu da Oracle nota 9,8 de 10. O defeito fica no Oracle XML DB, ou XDB, componente que trata requisições web, e não no login comum por SQL. O XDB lê o cabeçalho de autorização HTTP antes de validar as credenciais, e um valor malformado nele faz o software errar o tamanho do nome de usuário e gravar um byte fora da memória reservada. Como o erro ocorre antes da checagem de credenciais, trocar a senha do banco não resolve.",
+      "link": "https://boletimsec.com/oracle24shell-permite-executar-comandos-no-servidor-do-database/",
+      "published": "17/12/2026 12:00",
       "cves": [
-        "CVE-2026-142748"
+        "CVE-2026-127507"
       ],
-      "vendor": "Microsoft"
-    },
-    {
-      "title": "Empresa dos EUA é acusada de fornecer zero-days a spyware",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A Anistia Internacional e o Lighthouse Reports acusaram uma empresa de cibersegurança dos Estados Unidos de fornecer exploits zero-day à Intellexa, fabricante do spyware Predator. A empresa, Kryptos Logic, ganhou destaque em 2017 por seu papel na contenção do surto de ransomware WannaCry. Segundo a Anistia, a Intellexa, que vende o Predator a governos, contou com exploits de iOS e Android da Kryptos pelo menos de 2021 a 2024. A Anistia ligou os exploits a ataques confirmados do Predator na Grécia, no Egito e em Angola, com vítimas incluindo o jornalista grego Thanasis Koukakis e o político de oposição egípcio Ahmed Eltantawy.",
-      "link": "https://www.cisoadvisor.com.br/empresa-dos-eua-e-acusada-de-fornecer-zero-days-a-spyware/",
-      "published": "16/12/2026 12:00",
-      "cves": [],
       "vendor": null
+    },
+    {
+      "title": "FortiWeb: falha recente implanta contas admin e rouba chaves",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Atacantes estão explorando uma vulnerabilidade corrigida recentemente no FortiWeb, firewall de aplicação web (WAF) da Fortinet, segundo a empresa de cibersegurança Lava, que observou a exploração. A Lava ainda não publicou seu relatório sobre o caso. Rastreada como CVE-2026-142383 (CVSS 9,8), a falha é um problema de path traversal que permite a um atacante não autenticado realizar ações administrativas. A Fortinet anunciou as correções em 9 de dezembro, e código de prova de conceito (PoC) surgiu cerca de quatro dias depois. A exploração em ambiente real, porém, não parecia ter sido relatada anteriormente.",
+      "link": "https://www.cisoadvisor.com.br/fortiweb-falha-recente-implanta-contas-admin-e-rouba-chaves/",
+      "published": "17/12/2026 12:00",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "vendor": "Fortinet"
     }
   ]
 }
