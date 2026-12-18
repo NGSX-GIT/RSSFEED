@@ -1,70 +1,66 @@
 {
-  "generated_at": "2026-12-17T12:00:00.328398-03:00",
-  "theme": "Cloud, DevSecOps e Supply Chain",
+  "generated_at": "2026-12-18T12:00:00.032265-03:00",
+  "theme": "Top da Semana",
   "items_count": 5,
   "items": [
     {
-      "title": "CISA alerta para falhas críticas exploradas no VMware",
-      "source": "BoletimSec Notícias",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "A CISA, agência de cibersegurança dos EUA, incluiu no catálogo de falhas exploradas uma vulnerabilidade crítica no VMware vCenter Server, da Broadcom, e outra no ONLYOFFICE Workspace. Ambas dispensam login e receberam nota 9,8 de 10. A falha do vCenter é a CVE-2026-123903, no vmdir, o diretório do login único, o SSO. Quem alcança esse serviço pela rede passa por cima da autenticação e pode criar contas de administrador. A Broadcom a divulgou em 24 de novembro, sem relato de exploração na época. Segundo pesquisadores, um atacante apoiado por IA, sem autoria atribuída, usou uma prova de conceito pública cinco dias após a divulgação contra um vCenter 8.0.0 exposto e sem patch no Japão.",
-      "link": "https://boletimsec.com/cisa-alerta-para-falhas-criticas-exploradas-no-vmware/",
-      "published": "17/12/2026 12:00",
-      "cves": [
-        "CVE-2026-123903"
-      ],
-      "vendor": "VMware"
-    },
-    {
-      "title": "Oracle corrige 797 vulnerabilidades em atualização de dezembro",
+      "title": "CISA adiciona 22 falhas ao KEV, com exploração ativa",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "A Oracle anunciou na terça-feira (15/12) a publicação de 305 novos patches de segurança como parte de sua Atualização Crítica de Segurança (CSPU) de dezembro de 2026. Mais de 160 patches resolvem falhas que podem ser exploradas remotamente sem autenticação. Os avisos também listam 40 patches que corrigem 36 vulnerabilidades de severidade crítica, incluindo a CVE-2026-98432, problema de use-after-free no código de rede IPv4 do kernel do Linux. O Oracle Communications recebeu 110 patches de segurança, incluindo 90 para falhas exploráveis remotamente sem autenticação.",
-      "link": "https://www.cisoadvisor.com.br/oracle-corrige-797-vulnerabilidades-em-atualizacao-de-dezembro/",
-      "published": "17/12/2026 12:00",
-      "cves": [
-        "CVE-2026-98432"
-      ],
-      "vendor": "Linux"
-    },
-    {
-      "title": "Google lança modelo para defesa cibernética de ponta",
-      "source": "CISO Advisor",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "O Google DeepMind apresentou ontem o Gemini Titanium, modelo de cibersegurança de fronteira voltado para defesa cibernética, segundo o blog de Raluca Ada Popa, pesquisadora da divisão DeepMind. O modelo está disponível para parceiros aprovados por meio do Fairwind Beacon, nova camada do Fairwind Program, programa de defesa cibernética do Google para parceiros confiáveis, com exigências adicionais de verificação e controles de segurança mais rigorosos. A empresa afirma que o acesso é reservado a operadores de infraestrutura crítica aprovados, governos aliados e provedores autorizados de red team e pesquisa de segurança.",
-      "link": "https://www.cisoadvisor.com.br/google-lanca-gemini-titanium-defesa-cibernetica/",
-      "published": "17/12/2026 12:00",
+      "summary": "A Agência de Cibersegurança e Infraestrutura dos EUA (CISA) adicionou 22 falhas de segurança ao seu catálogo de vulnerabilidades exploradas conhecidas (KEV) em 16 de dezembro de 2026, após encontrar evidências de que atacantes as usaram em ataques reais. O lote abrange Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows e produtos da Apple, Apache, Veeam, SAP e outros. Algumas falhas datam de 2022, um lembrete de que uma vulnerabilidade não precisa ser nova para representar risco urgente.",
+      "link": "https://www.cisoadvisor.com.br/cisa-adiciona-22-falhas-ao-kev-com-exploracao-ativa/",
+      "published": "18/12/2026 12:00",
       "cves": [],
-      "vendor": "Google"
+      "vendor": "Microsoft"
     },
     {
-      "title": "Oracle24Shell permite executar comandos no servidor do Database",
-      "source": "BoletimSec Notícias",
+      "title": "Falha crítica no Oracle Database é corrigida após 24 anos",
+      "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Uma falha crítica no Oracle Database, batizada de Oracle24Shell, permite que um atacante sem usuário nem senha no banco execute comandos no sistema operacional do servidor. A falha é a CVE-2026-127507 e recebeu da Oracle nota 9,8 de 10. O defeito fica no Oracle XML DB, ou XDB, componente que trata requisições web, e não no login comum por SQL. O XDB lê o cabeçalho de autorização HTTP antes de validar as credenciais, e um valor malformado nele faz o software errar o tamanho do nome de usuário e gravar um byte fora da memória reservada. Como o erro ocorre antes da checagem de credenciais, trocar a senha do banco não resolve.",
-      "link": "https://boletimsec.com/oracle24shell-permite-executar-comandos-no-servidor-do-database/",
-      "published": "17/12/2026 12:00",
+      "summary": "A Oracle corrigiu, no dia 15, uma vulnerabilidade de execução remota de código (sem autenticação) no Oracle Database, registrada como CVE-2026-127507, e que existia desde 2002. A falha permitia a um atacante não autenticado rodar comandos no servidor sem as credenciais do banco de dados. Segundo o relatório técnico da Xint, que descobriu o problema, a vulnerabilidade está no Oracle XML DB (XDB), componente que acompanha o banco de dados: ao receber um cabeçalho de autenticação HTTP malformado, o componente que trata o login calcula o tamanho do nome de usuário de forma incorreta (um underflow) e grava um byte fora dos limites do buffer.",
+      "link": "https://www.cisoadvisor.com.br/falha-critica-oracle-database-corrigida-24-anos/",
+      "published": "18/12/2026 12:00",
       "cves": [
         "CVE-2026-127507"
       ],
       "vendor": null
     },
     {
-      "title": "FortiWeb: falha recente implanta contas admin e rouba chaves",
+      "title": "PHP corrige duas falhas críticas de RCE no Apache mod_php",
       "source": "CISO Advisor",
       "priority": "Alta",
       "category": "patches",
-      "summary": "Atacantes estão explorando uma vulnerabilidade corrigida recentemente no FortiWeb, firewall de aplicação web (WAF) da Fortinet, segundo a empresa de cibersegurança Lava, que observou a exploração. A Lava ainda não publicou seu relatório sobre o caso. Rastreada como CVE-2026-142383 (CVSS 9,8), a falha é um problema de path traversal que permite a um atacante não autenticado realizar ações administrativas. A Fortinet anunciou as correções em 9 de dezembro, e código de prova de conceito (PoC) surgiu cerca de quatro dias depois. A exploração em ambiente real, porém, não parecia ter sido relatada anteriormente.",
-      "link": "https://www.cisoadvisor.com.br/fortiweb-falha-recente-implanta-contas-admin-e-rouba-chaves/",
-      "published": "17/12/2026 12:00",
+      "summary": "O time de desenvolvimento do PHP publicou atualizações de segurança para múltiplas vulnerabilidades, incluindo duas falhas críticas que permitem a atacantes não autenticados executar código remotamente em servidores web Apache. As vulnerabilidades críticas, no entanto, afetam apenas servidores que executam o PHP como módulo do Apache (mod_php) em configurações específicas; servidores que usam PHP-FPM ou PHP-CGI não são atingidos pelas duas falhas, segundo o comunicado da equipe de segurança do PHP.",
+      "link": "https://www.cisoadvisor.com.br/php-corrige-duas-falhas-criticas-de-rce-no-apache-mod_php/",
+      "published": "18/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "Hackers exploram falha do SAP que dá acesso admin sem senha",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Uma falha crítica no SAP NetWeaver, a CVE-2026-120017, poderia permitir acesso administrativo sem senha por meio do componente SAML 2.0 SSO em certas configurações. A SAP avaliou a falha com nota 10,0 (crítica) e publicou a correção em 10 de novembro de 2026. Pesquisadores da Onapsis detectaram tentativas de exploração automatizadas na segunda semana de dezembro mirando contas privilegiadas nativas do SAP, incluindo SAP* e DDIC, mas não confirmaram logins bem-sucedidos nem identificaram organizações afetadas.",
+      "link": "https://www.cisoadvisor.com.br/hackers-exploram-falha-critica-do-sap-que-da-acesso-admin-sem-senha/",
+      "published": "18/12/2026 12:00",
       "cves": [
-        "CVE-2026-142383"
+        "CVE-2026-120017"
       ],
-      "vendor": "Fortinet"
+      "vendor": null
+    },
+    {
+      "title": "A equipe de segurança do Drupal confirmou a exploração de uma falha crítica no módulo JSON:API, parte do núcleo do si...",
+      "source": "BoletimSec Diário",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "A equipe de segurança do Drupal confirmou a exploração de uma falha crítica no módulo JSON:API, parte do núcleo do sistema, que pode expor dados restritos dos sites. Só são afetados os que têm o módulo instalado, e o…",
+      "link": "https://boletimsec.com/boletim-diario-ciberseguranca/",
+      "published": "18/12/2026 12:00",
+      "cves": [],
+      "vendor": null
     }
   ]
 }
