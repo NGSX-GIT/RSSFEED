@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-27T12:00:00.031410-03:00",
-  "theme": "Radar Geral",
+  "generated_at": "2026-12-28T12:00:00.069379-03:00",
+  "theme": "Panorama Executivo",
   "items_count": 5,
   "items": [
     {
-      "title": "3 dias Segurança Ataque hacker contra hospital afeta sessões de radioterapia no interior de SP",
+      "title": "5.741 vazamentos: usuário é o principal vetor de entrada",
+      "source": "CISO Advisor",
+      "priority": "Alta",
+      "category": "patches",
+      "summary": "Um levantamento da Push Security analisou mais de 20 mil registros públicos de vazamentos entre 2024 e 2026 e chegou a 5.741 casos confirmados com a sua forma de entrada identificada. Desse total, 1.688 casos envolveram ransomware ou extorsão como impacto. Na visão geral, 51,7% das brechas ocorreram por meio de usuários, 29,6% por software e 18,7% por terceiros cuja rota de entrada do fornecedor não foi informada, considerando cada brecha uma vez. O relatório é da Public Breach Census, assinado pelo pesquisador Dan Green.",
+      "link": "https://www.cisoadvisor.com.br/estudo-5741-vazamentos-usuario-principal-porta-entrada/",
+      "published": "28/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "4 dias Segurança Ataque hacker contra hospital afeta sessões de radioterapia no interior de SP",
       "source": "Canaltech Segurança",
       "priority": "Baixa",
       "category": "breach",
       "summary": "O Hospital da Mulher da Unicamp (Caism), em Campinas (SP), sofreu um ataque hacker no último domingo (20) que afetou o uso de equipamentos de radioterapia . Sessões em pacientes oncológicos foram adiadas e remarcadas durante a semana devido ao incidente. Em nota publicada pelo site G1, o Caism confirmou que a ofensiva envolveu um dos computadores do hospital e não teve vazamento de dados. O equipamento ficou fora de operação nos dias seguintes e alguns atendimentos precisaram ser remarcados, mas o hospital reforça que não há prejuízo clínico para apcientes . A instituição investiga o caso e adotou novas medidas de segurança para proteger a infraestrutura digital.",
       "link": "https://canaltech.com.br/seguranca/ataque-hacker-contra-hospital-afeta-sessoes-de-radioterapia-no-interior-de-sp/",
-      "published": "27/12/2026 12:00",
+      "published": "28/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "CISO que assume a IA sozinho vira “culpado oficial” do erro",
+      "title": "Pentágono convocará empresas para guerras cibernéticas",
       "source": "CISO Advisor",
       "priority": "Baixa",
       "category": "identity",
-      "summary": "IA já toma decisões de alto impacto em 51% das empresas, mas só 3% têm um alto executivo responsável pelo custo e pelo valor desse uso, aponta IBM Apenas 3% das empresas têm um alto executivo responsável pelo custo e pelo valor do uso de inteligência artificial, embora a despesa com tokens, unidade em que esse uso é cobrado, deva crescer 49% em média em 2027. Os dados são do estudo “5 Trends for 2027” , publicado em dezembro pelo IBM Institute for Business Value em colaboração com a Oxford Economics. O levantamento ouviu 1.000 executivos de 24 países em agosto e setembro de 2026.",
-      "link": "https://www.cisoadvisor.com.br/ciso-que-assume-a-ia-sozinho-vira-culpado-oficial-do-erro/",
-      "published": "27/12/2026 12:00",
+      "summary": "O Departamento de Defesa dos Estados Unidos divulgou em 24 de dezembro a versão não classificada de sua Estratégia Cibernética de 2026, que abandona a postura defensiva e passa a tratar o ciberespaço como domínio de guerra integrado, com três prioridades: integrar o cibernético a todos os domínios, contestar ameaças no ciberespaço e organizar as forças para dominar. Segundo o documento , o departamento afirma que os adversários conduzem campanhas em larga escala para se posicionar para efeitos de guerra, roubar tecnologias e corroer a vantagem militar americana, e que não permanecerá mais “em posição defensiva” nem medirá sucesso por número de operações, mas por impacto estratégico.",
+      "link": "https://www.cisoadvisor.com.br/pentagono-inclui-empresas-americanas-em-red-teams/",
+      "published": "28/12/2026 12:00",
       "cves": [],
       "vendor": null
     },
     {
-      "title": "A falha NemesIIS, do ASP.NET clássico, gerou 406.697 tentativas de ataque em 12 dias contra servidores-isca, montados...",
-      "source": "BoletimSec Diário",
+      "title": "Bancos belgas já desligam app e site à noite",
+      "source": "CISO Advisor",
+      "priority": "Baixa",
+      "category": "identity",
+      "summary": "Os bancos belgas Van Breda e Delen desligaram nos últimos dias seus aplicativos e sites durante a noite, por precaução. O Bank Delen informou ao portal De Tijd que “com os dias de Natal, constatamos um aumento geral da criminalidade cibernética” e que a instituição desligou o site e o aplicativo de consulta de contas entre as 22h e as 6h “para garantir que não houvesse nenhum risco para os clientes”. O banco ressaltou que o restante continua funcionando normalmente. O Bank Van Breda, banco associado ao Bank Delen, também adotou medidas preventivas nos últimos dias.",
+      "link": "https://www.cisoadvisor.com.br/bancos-belgas-van-breda-delen-desligam-app-site-noite/",
+      "published": "28/12/2026 12:00",
+      "cves": [],
+      "vendor": null
+    },
+    {
+      "title": "Falha de dez anos em driver MediaTek para WiFi",
+      "source": "CISO Advisor",
       "priority": "Baixa",
       "category": "patches",
-      "summary": "A falha NemesIIS, do ASP.NET clássico, gerou 406.697 tentativas de ataque em 12 dias contra servidores-isca, montados na internet para registrar esse tipo de ação. O número conta tentativas, e não servidores invadidos…",
-      "link": "https://boletimsec.com/boletim-diario-ciberseguranca/",
-      "published": "27/12/2026 12:00",
+      "summary": "Um adversário pode executar código em nível de kernel em qualquer roteador que traga o SDK de referência do driver WiFi da MediaTek, sem precisar de senha, PIN ou interação do usuário, bastando alcance de rádio e um laptop. A falha decorre de uma única chamada de memcpy sem verificação nesse SDK, segundo a descrição da palestra do pesquisador Daniil Gordeev no 40C3, o Chaos Computer Congress de 2026, maior “hacker party”, conferência e plataforma da Europa dedicada a tecnologia, sociedade e direitos civis, segundo o Tor Project .",
+      "link": "https://www.cisoadvisor.com.br/falha-driver-wifi-mediatek-execucao-codigo-roteadores/",
+      "published": "28/12/2026 12:00",
       "cves": [],
       "vendor": null
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "The Hacker News",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "published": "25/12/2026 12:53",
-      "cves": [],
-      "vendor": null
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "source": "The Hacker News",
-      "priority": "Alta",
-      "category": "patches",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "published": "24/12/2026 13:02",
-      "cves": [],
-      "vendor": "AWS"
     }
   ]
 }
